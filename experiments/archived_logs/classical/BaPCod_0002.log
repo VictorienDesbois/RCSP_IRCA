@@ -1,0 +1,99 @@
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+GIT VERSION RCSP: 
+GIT BRANCH: 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+VRPSolver v0.6.16, 10/11/2025, © Inria Bordeaux, France, vrpsolver.math.u-bordeaux.fr
+      Corresponds to the solver by Pessoa, Sadykov, Uchoa and Vanderbeck (2020)
+                 Paper: dx.doi.org/10.1007/s10107-020-01523-z
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   BaPCod v0.84, 10/11/2025, © Inria Bordeaux, France, bapcod.math.u-bordeaux.fr 
+           THIS CODE IS PROVIDED AS IS, USE IT AT YOUR OWN RISK
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Solving a classical RCSP instance:
+source = 3763
+target = 1022
+resource limits: 10000000 8629 17934 11120 
+Fake source edge: 4221->3763
+Fake target edge: 1022->4222
+RCSP file loaded: 4223 nodes, 8921 arcs, 4 resources
+End of Model init
+RCSP solver info : size of non-robust cut bitmask in a label is 640 bits
+RCSP solver info: sparse network detected
+Bucket steps were recalculated for graph G_0 : [400000]
+RCSP solver info : non-symmetric case as the reverse arc for 4221->3763 does not exist
+Bidirectional border value is initialised to 4.99882e+06
+RCSP solver info : number of forw. reachable buckets / buck. strongly connected components is 109773( 100% ) / 4273( 3.89258% )
+RCSP solver info : number of back. reachable buckets / buck. strongly connected components is 109748( 99.9772% ) / 4248( 3.87069% )
+RCSP solver info: std. label size is 88, ext. label size is 168
+Model is built TIME = 0h0m0s40t = 40
+************************************************************************************************
+**** BaB tree root node
+**** Local DB = -1e+12, global bounds : [ -1e+12 , 1e+12 ], TIME = 0h0m0s40t = 40
+**** 1 open nodes, 0 columns (0 active), 0 dyn. constrs. (0 active), 2 art. vars. (2 active)
+************************************************************************************************
+#<DWph=2> <it=  1> <et=0.44> <Mt= 0.00> <Spt= 0.04> <nCl=  1> <al=0.00> <DB= 4293.0000> <Mlp=12000.0000> <PB=1e+12> 
+<DWph=2> <it=  2> <et=0.44> <Mt= 0.00> <Spt= 0.00> <nCl=  0> <al=0.00> <DB= 4293.0000> <Mlp= 4293.0000> <PB=4293> 
+<DWph=1> <it=  3> <et=0.50> <Mt= 0.00> <Spt= 0.06> <nCl=  0> <al=0.00> <DB= 4293.0000> <Mlp= 4293.0000> <PB=4293> 
+    RCSP exact solver info for graph G_0 : TT = 0.245769, pt = 0.004674, dt = 0.238927, ct = 0.000139, ndl = 117082', bdl = 252306', odf = 184692', bsi = 5', bdch = 16450212', odch = 0', lcp = 4939531', #sols = 4
+<DWph=0> <it=  4> <et=0.75> <Mt= 0.00> <Spt= 0.24> <nCl=  3> <al=0.00> <DB= 4293.0000> <Mlp= 4293.0000> <PB=4293> 
+RCSP solver dynamic params and stats :  bidir.bord. = 4.99882e+06 aver.obdmd = 24.9884 aver.buck.num. = 25.9941
+@@ 1 0 4293 0.239066 0.239066 96.1552 0.75
+ColGenEvalAlg final dual bound: 4293 (rounded: 4293)
+New model incumbent solution 4293, TIME = 0h0m0s78t = 78
+************************************************************************************************
+Search is finished, global bounds : [ 4293 , 4293 ], TIME = 0h0m0s78t = 78
+************************************************************************************************
+search time: 0.689074
+
+=== Solution Structure ===
+Path found with 47 arcs:
+Path: 4221 -> 3763 -> 3837 -> 315 -> 3038 -> 3845 -> 3846 -> 304 -> 3498 -> 3878 -> 1576 -> 303 -> 302 -> 3633 -> 225 -> 2702 -> 221 -> 3474 -> 3473 -> 3702 -> 3664 -> 128 -> 261 -> 1359 -> 3991 -> 3931 -> 236 -> 194 -> 3544 -> 2935 -> 3550 -> 3545 -> 3549 -> 2936 -> 3101 -> 198 -> 3207 -> 379 -> 3069 -> 3372 -> 3367 -> 3362 -> 2596 -> 3370 -> 1021 -> 1024 -> 1022 -> 4222
+Total cost: 4293
+==========================
+
+------------------------------------------ 
+Best found solution of value 4293 : 
+Path 0 : 4221 -> 3763(0,0,0,0) -> 3837(60,25,443,5) -> 315(104,85,486,91) -> 3038(185,142,1457,120) -> 3845(258,147,1955,170) -> 3846(266,147,2058,188) -> 304(336,314,2160,324) -> 3498(363,563,2177,658) -> 3878(375,575,2190,688) -> 1576(466,579,2907,754) -> 303(705,684,5768,775) -> 302(746,780,5838,883) -> 3633(815,816,6303,894) -> 225(945,1088,6420,1334) -> 2702(968,1099,6589,1376) -> 221(987,1107,6801,1384) -> 3474(1015,1111,6988,1397) -> 3473(1045,1196,7049,1492) -> 3702(1203,1447,7269,1882) -> 3664(1268,1487,8045,1905) -> 128(1397,2445,8056,3151) -> 261(1502,2759,8220,3377) -> 1359(1532,2813,8282,3460) -> 3991(1806,2909,9711,3567) -> 3931(1852,2974,9773,3644) -> 236(1895,3200,9790,4028) -> 194(1905,3217,9826,4089) -> 3544(2546,5013,10692,5729) -> 2935(2607,5149,10769,5906) -> 3550(2617,5212,10786,5999) -> 3545(2623,5267,10802,6074) -> 3549(2629,5276,10814,6099) -> 2936(2638,5289,10836,6140) -> 3101(2925,5422,12706,6211) -> 198(3407,5445,16029,6453) -> 3207(3499,5675,16161,6660) -> 379(3526,5924,16184,6936) -> 3069(3534,5976,16184,6998) -> 3372(3719,6409,16457,7431) -> 3367(3772,6559,16504,7569) -> 3362(3784,6572,16521,7603) -> 2596(3895,6691,16660,7762) -> 3370(3943,6988,16687,8117) -> 1021(4194,7583,17025,8610) -> 1024(4217,7609,17048,8676) -> 1022(4293,8292,17060,9406) -> 4222(4293,8292,17060,9406), cost = 4293
+Solution is feasible
+------------------------------------------ 
+instances/RENNES.rcsp
+bcAverageDualSolSize 4 4 
+bcAveragePrimalSolSize 4 4 
+bcCountCg 3 
+bcCountCgSpSolverCall 3 
+bcCountCgT1 2 
+bcCountCol 4 
+bcCountMastSol 4 
+bcCountNodeGen 1 
+bcCountNodeProc 1 
+bcCountNodeTreat 1 
+bcCountPrimalSolSize 1 
+bcCountSpSol 3 
+bcEstimTreeSize 0 
+bcMaxDualSpaceSize 2 
+bcMaxIterCg 4 
+bcMaxNbColInMastLp 4 
+bcMaxNbRowInMastLp 2 
+bcMaxPUpd 1 
+bcMaxPrimalSpaceSize 2 
+bcRecBestDb 4293 
+bcRecBestInc 4293 
+bcRecRootDb 4293 
+bcRecRootInc 4293 
+bcRecRootLpVal 4293 
+bcTimeBaP 37.7663 & 0h0m0s37t 
+bcTimeCgSpOracle 34.9118 & 0h0m0s34t 
+bcTimeColGen 34.9939 & 0h0m0s34t 
+bcTimeHeurSpOracle 10.0614 & 0h0m0s10t 
+bcTimeMain 78.1592 & 0h0m0s78t 
+bcTimeMastMPsol 0.0644735 & 0h0m0s0t 
+bcTimeMastPrepareProbConfig 31.1221 & 0h0m0s31t 
+bcTimeRoot 78.1249 & 0h0m0s78t 
+bcTimeRootEval 78.1245 & 0h0m0s78t 
+bcTimeSetMast 1.97583 & 0h0m0s1t 
+bcTimeSpMPsol 34.7246 & 0h0m0s34t 
+bcTimeSpSol 34.7592 & 0h0m0s34t 
+bcTimeSpUpdateProb 0.184778 & 0h0m0s0t 
+BaPStat: instances/RENNES.rcsp & 78.1592 & 0h0m0s78t  \\ 
+TIME = 0h0m0s78t = 78
+comFileName = .out

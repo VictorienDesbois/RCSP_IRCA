@@ -1,0 +1,43 @@
+Resource Constrained Shortest Path Application
+instances/general_rcsp/ISTANBUL/ISTANBUL_4d_5nd_2.rcsp
+RCSP Solver
+Parameters:
+Logging: 0
+Optimization: 1
+Tree Heuristic: 1
+Instance instances/general_rcsp/ISTANBUL/ISTANBUL_4d_5nd_2.rcsp loaded.
+Solving an RCSP instance with 10002 vertices, 5 non disposable resources, 4 disposable resources, with source=10000 and target=10001
+max_depth: 47
+vertex: 5352
+Disposable upper guard 0to target t =1000000000
+Disposable upper guard 1to target t =332416
+Disposable upper guard 2to target t =404688
+Disposable upper guard 3to target t =398848
+ | Dijkstra for resource 0
+ | Dijkstra for resource 1
+ | Dijkstra for resource 2
+ | Dijkstra for resource 3
+Dijkstra does not find negative cycles
+FIND MANDATORY EDGES:
+Upper bound and lower bound on guards to reach t:
+[1,1]
+[1,1]
+[1,1]
+[1,1]
+[-10,-10]
+mandatory resource id: 0
+mandatory resource id: 1
+mandatory resource id: 2
+mandatory resource id: 3
+mandatory resource id: 4
+351->8012
+6050->6054
+3974->3909
+1453->1452
+PRE-COMPUTE DIST FOR VERTICES OF MANDATORY EDGES:
+mandatory vertices size: 8
+compute non disposable dist for vertices 351 and 8012
+compute non disposable dist for vertices 6050 and 6054
+compute non disposable dist for vertices 3974 and 3909
+compute non disposable dist for vertices 1453 and 1452
+ the max delta cost=15034

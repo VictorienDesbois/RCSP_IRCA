@@ -1,0 +1,6 @@
+# Auto-generated experiment instance with tau=0.6
+graph_file instances/NEWYORK.rcsp
+erca_files instances/NEWYORK_ERCA/NEWYORK-c1.gr instances/NEWYORK_ERCA/NEWYORK-c2.gr instances/NEWYORK_ERCA/NEWYORK-c3.gr instances/NEWYORK_ERCA/NEWYORK-c4.gr
+source 162787
+target 163738
+resource_upper_bounds 1482 34958 37469

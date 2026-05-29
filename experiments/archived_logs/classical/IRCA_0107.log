@@ -1,0 +1,49 @@
+Resource Constrained Shortest Path Application
+source: 26175
+target: 5999
+Upper bound: 2147483647
+Upper bound: 82814
+Upper bound: 70595
+Upper bound: 97995
+Upper bound: 986
+Upper bound: 3622
+Upper bound: 2285
+Upper bound: 2830
+RCSP Solver
+Solving the instance instances/ISTANBUL.rcsp
+Instance instances/ISTANBUL.rcsp loaded.
+Solving an RCSP instance with 39509 vertices, 0 non disposable resources, 8 disposable resources, with source=39507 and target=39508
+number of disposable resources: 8
+nb vertices: 39509
+39507
+max_depth: 136
+vertex: 34111
+Upper bound to target 0=2147483647
+Upper bound to target 1=82814
+Upper bound to target 2=70595
+Upper bound to target 3=97995
+Upper bound to target 4=986
+Upper bound to target 5=3622
+Upper bound to target 6=2285
+Upper bound to target 7=2830
+ | Dijkstra for resource 0
+ | Dijkstra for resource 1
+ | Dijkstra for resource 2
+ | Dijkstra for resource 3
+ | Dijkstra for resource 4
+ | Dijkstra for resource 5
+ | Dijkstra for resource 6
+ | Dijkstra for resource 7
+Dijkstra does not find negative cycles
+ the max delta cost=20871
+Number of steps: 12566
+---
+Path size: 164
+39507 26175 36333 36334 27939 26156 36328 36327 26151 26135 25937 25929 25945 26137 25943 15322 15431 33585 15421 15424 25408 30721 30487 31265 31264 30731 31267 29355 15397 30486 30485 30704 30698 30693 30482 33581 30479 34599 34598 34600 32107 32041 34604 30472 30722 32501 33096 38021 38770 38771 38020 30900 30470 30398 28154 30451 28151 30445 30448 30460 30459 28153 30942 30276 30941 34696 30939 34698 30282 30281 30944 2054 25235 34703 2055 2047 2041 10312 16557 32726 4450 4458 4437 4443 4455 4456 4275 17369 4274 4276 4277 4013 4269 4279 4012 38060 4260 4237 4011 4004 4006 4010 4177 3996 3981 3985 3994 4148 3992 4153 3990 38955 3987 4134 3554 3570 3495 3497 4166 3493 3491 3489 4181 3569 3583 3584 34171 3585 3579 3616 3597 3595 3624 3605 3662 3663 3699 3679 3641 3637 3633 3647 3653 3654 3625 17287 5003 5004 4983 4973 17180 4881 5012 5013 5973 5976 5980 5972 3859 5014 5988 5985 5999 39508 
+The path is correct.
+Number of comparisons: 1121575
+Queue size: 15266
+
+Pre-computation time: 0.825247
+Computation time: 0.0150756
+Total time: 1.14954

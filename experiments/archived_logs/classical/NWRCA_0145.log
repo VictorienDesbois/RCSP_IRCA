@@ -1,0 +1,30 @@
+Resource Constrained Shortest Path Application
+source: 184699
+target: 50713
+Upper bound: 2147483647
+Upper bound: 1846
+Upper bound: 31388
+Upper bound: 53548
+Upper bound: 40562
+Upper bound: 149
+RCSP Solver
+Solving the instance instances/NEWYORK.rcsp
+Instance instances/NEWYORK.rcsp loaded.
+Solving an RCSP instance with 219220 vertices, 0 non disposable resources, 6 disposable resources, with source=219218 and target=219219
+Solve with NWRCA*!
+max_depth: 134
+vertex: 81859
+ | Dijkstra for resource 0
+ | Dijkstra for resource 1
+ | Dijkstra for resource 2
+ | Dijkstra for resource 3
+ | Dijkstra for resource 4
+ | Dijkstra for resource 5
+Dijkstra does not find negative cycles
+Number of comparisons: 1118028439
+Queue size: 0
+Numbers of results: 0
+
+Pre-computation time: 4.01722
+Computation time: 30.6576
+Total time: 36.2418

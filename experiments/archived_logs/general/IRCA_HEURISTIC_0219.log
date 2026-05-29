@@ -1,0 +1,44 @@
+Resource Constrained Shortest Path Application
+instances/general_rcsp/NEWYORK/NEWYORK_2d_3nd_4.rcsp
+RCSP Solver
+Parameters:
+Logging: 0
+Optimization: 1
+Tree Heuristic: 1
+Instance instances/general_rcsp/NEWYORK/NEWYORK_2d_3nd_4.rcsp loaded.
+Solving an RCSP instance with 10002 vertices, 3 non disposable resources, 2 disposable resources, with source=10000 and target=10001
+max_depth: 62
+vertex: 2906
+Disposable upper guard 0to target t =1000000000
+Disposable upper guard 1to target t =28854
+ | Dijkstra for resource 0
+ | Dijkstra for resource 1
+Dijkstra does not find negative cycles
+FIND MANDATORY EDGES:
+Upper bound and lower bound on guards to reach t:
+[1,1]
+[1,1]
+[1,1]
+mandatory resource id: 0
+mandatory resource id: 1
+mandatory resource id: 2
+3969->543
+6184->6189
+3632->4255
+PRE-COMPUTE DIST FOR VERTICES OF MANDATORY EDGES:
+mandatory vertices size: 6
+compute non disposable dist for vertices 3969 and 543
+compute non disposable dist for vertices 6184 and 6189
+compute non disposable dist for vertices 3632 and 4255
+ the max delta cost=28430
+Number of steps: 2762984
+---
+Path size: 217
+10000 9834 5820 5819 5818 5817 5815 5816 7625 6352 6369 6370 6367 8126 6359 6356 8071 6353 6387 8076 8068 6388 6517 8086 8080 6291 8007 8006 6290 8197 8198 7112 6296 6295 7110 7712 4679 6770 6258 6773 8990 8991 8103 6223 6226 7079 7104 7102 7103 6321 7076 7077 7075 4249 3632 4255 3632 4249 7075 7077 7076 6321 6229 6230 6231 9788 6233 8981 6245 6246 6247 6292 6288 7229 8022 6242 6665 6239 6240 6667 6666 6670 6669 6679 7607 6678 7912 7597 7603 8941 6184 6189 6184 8941 7603 7597 7912 6678 7607 6679 6669 6670 6666 6667 6240 6239 6665 6242 8022 7229 6301 1533 7874 7880 7875 4640 3844 1494 822 4641 4642 7889 7892 7897 7215 7222 4643 2753 7211 7199 4644 4645 6324 4787 6928 7305 838 6342 7324 5116 9508 9242 8502 5115 5114 9114 5158 8499 3507 4735 5289 3969 543 3969 5289 4735 3507 8499 5158 9114 5114 5115 8502 9242 9508 5116 7324 8566 8562 7325 6341 6337 7857 7306 6327 9949 7205 7204 7042 6307 7582 6212 6215 6424 6420 6351 6345 6346 6347 9437 8697 7059 9438 8113 8115 8116 8114 8696 8626 8112 8328 8326 9726 4136 9722 9724 1965 1964 1963 1962 1961 1960 519 4587 2249 3289 10001 
+The path is correct.
+Number of comparisons: 333763113
+Queue size: 110446
+
+Pre-computation time: 0.212139
+Computation time: 17.4486
+Total time: 17.7654

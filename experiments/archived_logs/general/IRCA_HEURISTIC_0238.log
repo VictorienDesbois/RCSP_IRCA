@@ -1,0 +1,44 @@
+Resource Constrained Shortest Path Application
+instances/general_rcsp/NEWYORK/NEWYORK_4d_2nd_3.rcsp
+RCSP Solver
+Parameters:
+Logging: 0
+Optimization: 1
+Tree Heuristic: 1
+Instance instances/general_rcsp/NEWYORK/NEWYORK_4d_2nd_3.rcsp loaded.
+Solving an RCSP instance with 10002 vertices, 2 non disposable resources, 4 disposable resources, with source=10000 and target=10001
+max_depth: 64
+vertex: 2906
+Disposable upper guard 0to target t =1000000000
+Disposable upper guard 1to target t =29439
+Disposable upper guard 2to target t =662265
+Disposable upper guard 3to target t =404091
+ | Dijkstra for resource 0
+ | Dijkstra for resource 1
+ | Dijkstra for resource 2
+ | Dijkstra for resource 3
+Dijkstra does not find negative cycles
+FIND MANDATORY EDGES:
+Upper bound and lower bound on guards to reach t:
+[1,1]
+[1,1]
+mandatory resource id: 0
+mandatory resource id: 1
+5386->5149
+6411->6406
+PRE-COMPUTE DIST FOR VERTICES OF MANDATORY EDGES:
+mandatory vertices size: 4
+compute non disposable dist for vertices 5386 and 5149
+compute non disposable dist for vertices 6411 and 6406
+ the max delta cost=26250
+Number of steps: 229
+---
+Path size: 229
+10000 160 161 6596 7655 7656 7665 7535 6735 169 7666 149 7533 6374 5738 5745 6362 6365 6354 6359 6356 8071 6353 6387 8076 8068 6388 6517 8086 8080 6291 8007 8006 6290 8197 8198 7112 6296 6295 7110 7712 4679 6770 1140 6261 938 8388 8384 8385 8399 8403 8392 8397 8394 8389 2972 7090 4680 8993 7720 6702 8609 7717 7085 6221 9583 2490 9659 9458 2491 9641 4755 3663 1881 4818 5386 5149 5386 4818 1881 3663 2282 2283 2284 4756 9793 7066 6232 8196 6233 8981 6245 6270 6251 7998 6244 7988 7987 6313 7989 7990 7581 8064 8066 7835 9306 7053 9822 4988 7148 7149 7145 7144 7138 9100 9099 9098 9097 8887 8888 6414 6415 6417 6416 8578 7846 7851 7849 6413 6412 6411 6406 6411 6412 6413 7849 7851 7846 8578 6416 6417 7131 7132 7728 7129 7125 7122 7121 7120 7119 6876 7730 793 3263 6875 6877 5521 2763 5288 5463 4443 2616 2615 2980 5547 2783 2784 4089 9931 2295 2338 2337 2336 2335 2334 2333 2332 2331 2330 2329 3952 9263 9264 1014 3001 3000 2999 2998 2744 1723 2997 2996 2995 8369 2994 2993 1336 4248 6861 4965 9828 9132 4795 4574 4573 4572 4571 4570 4569 8455 8451 2479 2480 2481 2482 2124 2484 7234 6808 6811 2485 2486 2487 8180 6868 5542 3117 3118 10001 
+The path is correct.
+Number of comparisons: 5532
+Queue size: 451
+
+Pre-computation time: 0.261133
+Computation time: 0.00124913
+Total time: 0.336485

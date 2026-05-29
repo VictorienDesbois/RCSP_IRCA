@@ -1,0 +1,51 @@
+Resource Constrained Shortest Path Application
+instances/general_rcsp/ISTANBUL/ISTANBUL_8d_5nd_0.rcsp
+RCSP Solver
+Parameters:
+Logging: 0
+Optimization: 1
+Tree Heuristic: 0
+Instance instances/general_rcsp/ISTANBUL/ISTANBUL_8d_5nd_0.rcsp loaded.
+Solving an RCSP instance with 10002 vertices, 5 non disposable resources, 8 disposable resources, with source=10000 and target=10001
+max_depth: 57
+vertex: 4173
+Disposable upper guard 0to target t =1000000000
+Disposable upper guard 1to target t =696200
+Disposable upper guard 2to target t =751300
+Disposable upper guard 3to target t =704280
+Disposable upper guard 4to target t =5220
+Disposable upper guard 5to target t =14480
+Disposable upper guard 6to target t =6700
+Disposable upper guard 7to target t =37020
+ | Dijkstra for resource 0
+ | Dijkstra for resource 1
+ | Dijkstra for resource 2
+ | Dijkstra for resource 3
+ | Dijkstra for resource 4
+ | Dijkstra for resource 5
+ | Dijkstra for resource 6
+ | Dijkstra for resource 7
+Dijkstra does not find negative cycles
+FIND MANDATORY EDGES:
+Upper bound and lower bound on guards to reach t:
+[1,1]
+[1,1]
+[1,1]
+[1,1]
+[7,7]
+mandatory resource id: 0
+mandatory resource id: 1
+mandatory resource id: 2
+mandatory resource id: 3
+mandatory resource id: 4
+8016->8616
+344->598
+9971->9561
+3831->8836
+PRE-COMPUTE DIST FOR VERTICES OF MANDATORY EDGES:
+mandatory vertices size: 8
+compute non disposable dist for vertices 8016 and 8616
+compute non disposable dist for vertices 344 and 598
+compute non disposable dist for vertices 9971 and 9561
+compute non disposable dist for vertices 3831 and 8836
+ the max delta cost=15034

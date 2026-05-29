@@ -1,0 +1,33 @@
+Resource Constrained Shortest Path Application
+source: 4
+target: 1465
+Upper bound: 2147483647
+Upper bound: 21145
+Upper bound: 28890
+Upper bound: 26588
+Upper bound: 707
+Upper bound: 2391
+RCSP Solver
+Solving the instance instances/RENNES.rcsp
+Instance instances/RENNES.rcsp loaded.
+Solving an RCSP instance with 4223 vertices, 0 non disposable resources, 6 disposable resources, with source=4221 and target=4222
+Solve with NWRCA*!
+max_depth: 107
+vertex: 1471
+ | Dijkstra for resource 0
+ | Dijkstra for resource 1
+ | Dijkstra for resource 2
+ | Dijkstra for resource 3
+ | Dijkstra for resource 4
+ | Dijkstra for resource 5
+Dijkstra does not find negative cycles
+Number of comparisons: 587941
+Queue size: 3073
+Numbers of results: 1
+Path nb 1
+4222 1465 1464 1461 1472 1459 1460 1406 518 517 3748 516 1054 934 932 1351 1646 935 936 3959 1372 1639 1640 2073 1396 1339 1374 1373 4178 1340 912 1798 243 2075 2208 1944 2206 2204 1210 242 2202 3765 3287 3291 3288 3304 3299 3854 2707 1138 1139 1570 226 227 3426 968 1036 3318 3319 36 2136 35 3732 4066 1593 3120 34 1282 1279 2331 33 1278 1277 1271 3390 3647 3030 3876 868 892 1084 31 30 29 3939 2518 2130 2131 2126 3018 3644 3645 2120 2112 74 2111 849 2847 24 25 3110 3135 4165 784 3401 77 4011 785 788 23 3397 22 4 4221
+Path size: 114
+
+Pre-computation time: 0.0396101
+Computation time: 0.0144852
+Total time: 0.0935665

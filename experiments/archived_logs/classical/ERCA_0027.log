@@ -1,0 +1,52 @@
+[INFO] input arg[0]=./solvers/ERCA/run_erca
+[INFO] input arg[1]=5
+[INFO] input arg[2]=1466
+[INFO] input arg[3]=3600
+[INFO] input arg[4]=6
+[INFO] input arg[5]=instances/RENNES_ERCA/RENNES-c1.gr
+[INFO] input arg[6]=instances/RENNES_ERCA/RENNES-c2.gr
+[INFO] input arg[7]=instances/RENNES_ERCA/RENNES-c3.gr
+[INFO] input arg[8]=instances/RENNES_ERCA/RENNES-c4.gr
+[INFO] input arg[9]=instances/RENNES_ERCA/RENNES-c5.gr
+[INFO] input arg[10]=instances/RENNES_ERCA/RENNES-c6.gr
+[INFO] input arg[11]=21145
+[INFO] input arg[12]=28890
+[INFO] input arg[13]=26588
+[INFO] input arg[14]=707
+[INFO] input arg[15]=2391
+[INFO] input arg[16]=logs/RENNES_instance_5r_15.txt_result.txt
+ get resource limit 21145
+ get resource limit 28890
+ get resource limit 26588
+ get resource limit 707
+ get resource limit 2391
+Running read_graph_file(): 
+cost_fname 0: instances/RENNES_ERCA/RENNES-c1.gr
+cost_fname 1: instances/RENNES_ERCA/RENNES-c2.gr
+cost_fname 2: instances/RENNES_ERCA/RENNES-c3.gr
+cost_fname 3: instances/RENNES_ERCA/RENNES-c4.gr
+cost_fname 4: instances/RENNES_ERCA/RENNES-c5.gr
+cost_fname 5: instances/RENNES_ERCA/RENNES-c6.gr
+p:num_nodes: 4221
+p:num_edges: 8919
+num_nodes: 4221
+num_edges: 8919
+cdims: 6
+[INFO] RunERCA, M=6 time_limit = 3600
+OPEN LIST SIZE: 2092
+[INFO] ERCAKd::_PostProcRes...
+[INFO] computation time: 0.0625433
+[INFO] ERCAKd::Search exit.
+Total computation time: 0.115987
+
+===== ERCA result.txt =====
+Results: 
+rt_initHeu: 0.0158281
+rt_search: 0.0625433
+timeout: 0
+N: 1
+Label: 19009
+[8988,20998,28884,26482,686,2262,]
+5 23 3398 24 789 786 4012 78 3402 785 4166 3136 3111 26 25 2848 850 2112 75 2113 2121 3646 3645 3019 2127 2132 2131 2519 3940 30 31 32 1085 893 869 3877 3031 3648 3391 1272 1278 1279 34 2332 1280 1283 35 3121 1594 4067 3733 36 2137 37 3320 3319 1037 969 3427 228 227 1571 1140 1139 2708 3855 3300 3305 3289 3292 3288 3766 2203 243 1211 2205 2207 1945 2209 2076 244 1799 913 1341 4179 1374 1375 1340 1397 2074 1641 1640 1373 3960 937 936 1647 1352 933 935 1055 517 3749 518 519 1407 1461 1460 1473 1462 1465 1466 
+
+===== END result.txt =====

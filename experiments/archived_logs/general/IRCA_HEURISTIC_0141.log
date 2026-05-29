@@ -1,0 +1,48 @@
+Resource Constrained Shortest Path Application
+instances/general_rcsp/ISTANBUL/ISTANBUL_4d_3nd_1.rcsp
+RCSP Solver
+Parameters:
+Logging: 0
+Optimization: 1
+Tree Heuristic: 1
+Instance instances/general_rcsp/ISTANBUL/ISTANBUL_4d_3nd_1.rcsp loaded.
+Solving an RCSP instance with 10002 vertices, 3 non disposable resources, 4 disposable resources, with source=10000 and target=10001
+max_depth: 48
+vertex: 5484
+Disposable upper guard 0to target t =1000000000
+Disposable upper guard 1to target t =233200
+Disposable upper guard 2to target t =364760
+Disposable upper guard 3to target t =302049
+ | Dijkstra for resource 0
+ | Dijkstra for resource 1
+ | Dijkstra for resource 2
+ | Dijkstra for resource 3
+Dijkstra does not find negative cycles
+FIND MANDATORY EDGES:
+Upper bound and lower bound on guards to reach t:
+[1,1]
+[1,1]
+[1,1]
+mandatory resource id: 0
+mandatory resource id: 1
+mandatory resource id: 2
+63->7612
+428->427
+502->505
+PRE-COMPUTE DIST FOR VERTICES OF MANDATORY EDGES:
+mandatory vertices size: 6
+compute non disposable dist for vertices 63 and 7612
+compute non disposable dist for vertices 428 and 427
+compute non disposable dist for vertices 502 and 505
+ the max delta cost=15034
+Number of steps: 5273
+---
+Path size: 227
+10000 8195 8168 9767 8167 8166 8088 8183 8089 9643 8177 9644 8103 8101 8469 8137 8104 8252 8120 504 505 502 505 506 501 9657 4845 798 1708 7419 796 8377 797 7418 794 1697 4846 9641 895 896 806 9688 1521 1039 8736 2116 1040 1018 1021 8240 1010 1014 937 1022 1024 1025 30 18 1051 31 1273 1265 1268 7606 7605 1278 8670 8719 63 7612 63 8719 8670 1278 7605 7606 1268 1265 1273 31 1051 18 8490 9 15 8244 9067 7525 1491 1499 1500 1530 1973 1517 1518 1974 1968 1969 1967 1435 8723 2611 4664 4665 4669 4654 4650 4648 4668 3294 3293 4607 4605 4603 3292 4601 4618 3291 3290 7577 5365 5398 636 9127 5404 5408 5412 5414 9126 90 5545 5432 5575 5441 5578 5450 5595 211 8348 8923 8009 5611 7859 7867 5345 7877 8942 85 8921 5061 5128 78 135 8153 7358 5715 8381 8629 8380 8379 46 7365 4927 7351 6327 6331 313 6339 401 312 6348 6350 6363 6384 6394 6410 408 406 392 409 429 7957 7960 428 427 428 7960 7957 429 409 392 406 408 6410 6394 6384 6363 6350 6348 312 401 6339 313 6331 6327 7351 4927 47 48 44 9316 45 9627 72 71 4732 441 8074 8228 8385 4814 4823 9706 4825 4826 8004 10001 
+The path is correct.
+Number of comparisons: 109715
+Queue size: 3058
+
+Pre-computation time: 0.322776
+Computation time: 0.0130051
+Total time: 0.428887

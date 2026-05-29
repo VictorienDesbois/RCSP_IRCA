@@ -1,0 +1,60 @@
+[INFO] input arg[0]=./solvers/ERCA/run_erca
+[INFO] input arg[1]=554
+[INFO] input arg[2]=257
+[INFO] input arg[3]=3600
+[INFO] input arg[4]=8
+[INFO] input arg[5]=instances/RENNES_ERCA/RENNES-c1.gr
+[INFO] input arg[6]=instances/RENNES_ERCA/RENNES-c2.gr
+[INFO] input arg[7]=instances/RENNES_ERCA/RENNES-c3.gr
+[INFO] input arg[8]=instances/RENNES_ERCA/RENNES-c4.gr
+[INFO] input arg[9]=instances/RENNES_ERCA/RENNES-c5.gr
+[INFO] input arg[10]=instances/RENNES_ERCA/RENNES-c6.gr
+[INFO] input arg[11]=instances/RENNES_ERCA/RENNES-c7.gr
+[INFO] input arg[12]=instances/RENNES_ERCA/RENNES-c8.gr
+[INFO] input arg[13]=22930
+[INFO] input arg[14]=21255
+[INFO] input arg[15]=28351
+[INFO] input arg[16]=583
+[INFO] input arg[17]=2109
+[INFO] input arg[18]=1655
+[INFO] input arg[19]=1002
+[INFO] input arg[20]=logs/RENNES_instance_7r_55.txt_result.txt
+ get resource limit 22930
+ get resource limit 21255
+ get resource limit 28351
+ get resource limit 583
+ get resource limit 2109
+ get resource limit 1655
+ get resource limit 1002
+Running read_graph_file(): 
+cost_fname 0: instances/RENNES_ERCA/RENNES-c1.gr
+cost_fname 1: instances/RENNES_ERCA/RENNES-c2.gr
+cost_fname 2: instances/RENNES_ERCA/RENNES-c3.gr
+cost_fname 3: instances/RENNES_ERCA/RENNES-c4.gr
+cost_fname 4: instances/RENNES_ERCA/RENNES-c5.gr
+cost_fname 5: instances/RENNES_ERCA/RENNES-c6.gr
+cost_fname 6: instances/RENNES_ERCA/RENNES-c7.gr
+cost_fname 7: instances/RENNES_ERCA/RENNES-c8.gr
+p:num_nodes: 4221
+p:num_edges: 8919
+num_nodes: 4221
+num_edges: 8919
+cdims: 8
+[INFO] RunERCA, M=8 time_limit = 3600
+OPEN LIST SIZE: 39554
+[INFO] ERCAKd::_PostProcRes...
+[INFO] computation time: 131.833
+[INFO] ERCAKd::Search exit.
+Total computation time: 132.193
+
+===== ERCA result.txt =====
+Results: 
+rt_initHeu: 0.0230702
+rt_search: 131.833
+timeout: 0
+N: 1
+Label: 662032
+[8213,22625,21071,28040,561,1909,1617,966,]
+554 2287 2327 2295 2294 2290 2289 3175 3174 2828 2826 2038 2039 2040 2041 2034 1840 3774 3775 3776 2059 2062 2064 2065 3282 3284 2054 2057 2056 876 1921 1920 1913 1914 1965 1966 1955 1175 1174 1179 4063 402 3742 3115 1168 3647 3113 1039 36 2137 37 3320 38 2138 3318 3082 895 1568 3510 1567 71 704 3949 953 865 954 3151 958 959 3034 3035 144 139 2609 674 384 2270 17 125 18 253 1250 679 678 236 1253 251 733 1985 3704 2624 129 3492 3757 3470 221 259 257 
+
+===== END result.txt =====

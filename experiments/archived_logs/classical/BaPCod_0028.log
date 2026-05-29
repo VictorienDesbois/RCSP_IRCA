@@ -1,0 +1,105 @@
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+GIT VERSION RCSP: 
+GIT BRANCH: 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+VRPSolver v0.6.16, 10/11/2025, © Inria Bordeaux, France, vrpsolver.math.u-bordeaux.fr
+      Corresponds to the solver by Pessoa, Sadykov, Uchoa and Vanderbeck (2020)
+                 Paper: dx.doi.org/10.1007/s10107-020-01523-z
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   BaPCod v0.84, 10/11/2025, © Inria Bordeaux, France, bapcod.math.u-bordeaux.fr 
+           THIS CODE IS PROVIDED AS IS, USE IT AT YOUR OWN RISK
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Solving a classical RCSP instance:
+source = 159
+target = 916
+resource limits: 10000000 10859 18195 13765 346 1151 
+Fake source edge: 4221->159
+Fake target edge: 916->4222
+RCSP file loaded: 4223 nodes, 8921 arcs, 6 resources
+End of Model init
+RCSP solver info : size of non-robust cut bitmask in a label is 640 bits
+RCSP solver info: sparse network detected
+Bucket steps were recalculated for graph G_0 : [400000]
+RCSP solver info : non-symmetric case as the reverse arc for 4221->159 does not exist
+Bidirectional border value is initialised to 4.99882e+06
+RCSP solver info : number of forw. reachable buckets / buck. strongly connected components is 109773( 100% ) / 4273( 3.89258% )
+RCSP solver info : number of back. reachable buckets / buck. strongly connected components is 109748( 99.9772% ) / 4248( 3.87069% )
+RCSP solver info: std. label size is 208, ext. label size is 288
+Model is built TIME = 0h0m0s45t = 45
+************************************************************************************************
+**** BaB tree root node
+**** Local DB = -1e+12, global bounds : [ -1e+12 , 1e+12 ], TIME = 0h0m0s45t = 45
+**** 1 open nodes, 0 columns (0 active), 0 dyn. constrs. (0 active), 2 art. vars. (2 active)
+************************************************************************************************
+#<DWph=2> <it=  1> <et=0.51> <Mt= 0.00> <Spt= 0.05> <nCl=  0> <al=0.00> <DB=12000.0000> <Mlp=12000.0000> <PB=1e+12> 
+#<DWph=2> <it=  2> <et=0.56> <Mt= 0.00> <Spt= 0.05> <nCl=  0> <al=0.00> <DB=24000.0000> <Mlp=24000.0000> <PB=1e+12> 
+#<DWph=2> <it=  3> <et=0.60> <Mt= 0.00> <Spt= 0.05> <nCl=  0> <al=0.00> <DB=48000.0000> <Mlp=48000.0000> <PB=1e+12> 
+#<DWph=2> <it=  4> <et=0.65> <Mt= 0.00> <Spt= 0.04> <nCl=  0> <al=0.00> <DB=96000.0000> <Mlp=96000.0000> <PB=1e+12> 
+#<DWph=2> <it=  5> <et=0.70> <Mt= 0.00> <Spt= 0.05> <nCl=  0> <al=0.00> <DB=192000.0000> <Mlp=192000.0000> <PB=1e+12> 
+#<DWph=2> <it=  6> <et=0.75> <Mt= 0.00> <Spt= 0.05> <nCl=  0> <al=0.00> <DB=384000.0000> <Mlp=384000.0000> <PB=1e+12> 
+ Artificial variables in the solution : decreasing phase of stage 
+#<DWph=1> <it=  7> <et=1.99> <Mt= 0.00> <Spt= 1.24> <nCl=  1> <al=0.00> <DB= 5540.0000> <Mlp=384000.0000> <PB=1e+12> 
+<DWph=1> <it=  8> <et=1.99> <Mt= 0.00> <Spt= 0.00> <nCl=  0> <al=0.00> <DB= 5540.0000> <Mlp= 5540.0000> <PB=5540> 
+    RCSP exact solver info for graph G_0 : TT = 4.05722, pt = 0.004606, dt = 4.05031, ct = 0.000149, ndl = 913618', bdl = 1491640', odf = 1203623', bsi = 1', bdch = 331970765', odch = 0', lcp = 103645063', #sols = 1
+<DWph=0> <it=  9> <et=6.05> <Mt= 0.00> <Spt= 4.06> <nCl=  0> <al=0.00> <DB= 5540.0000> <Mlp= 5540.0000> <PB=5540> 
+RCSP solver dynamic params and stats :  bidir.bord. = 4.99882e+06 aver.obdmd = 24.9884 aver.buck.num. = 25.9941
+@@ 1 0 5540 4.05046 4.05046 96.1552 6.05
+ColGenEvalAlg final dual bound: 5540 (rounded: 5540)
+New model incumbent solution 5540, TIME = 0h0m6s7t = 607
+************************************************************************************************
+Search is finished, global bounds : [ 5540 , 5540 ], TIME = 0h0m6s7t = 607
+************************************************************************************************
+search time: 5.97754
+
+=== Solution Structure ===
+Path found with 60 arcs:
+Path: 4221 -> 159 -> 165 -> 140 -> 160 -> 202 -> 65 -> 3608 -> 47 -> 688 -> 46 -> 687 -> 2955 -> 3061 -> 45 -> 42 -> 41 -> 60 -> 975 -> 39 -> 38 -> 842 -> 893 -> 886 -> 845 -> 3307 -> 3306 -> 3308 -> 3302 -> 3304 -> 3288 -> 3294 -> 1142 -> 1155 -> 3027 -> 923 -> 2026 -> 1160 -> 400 -> 1194 -> 1193 -> 872 -> 1195 -> 1906 -> 1911 -> 873 -> 1994 -> 2952 -> 2949 -> 4054 -> 4055 -> 1838 -> 2242 -> 1839 -> 2033 -> 2244 -> 2240 -> 915 -> 2234 -> 916 -> 4222
+Total cost: 5540
+==========================
+
+------------------------------------------ 
+Best found solution of value 5540 : 
+Path 0 : 4221 -> 159(0,0,0,0,0,0) -> 165(31,47,36,88,6,27) -> 140(136,73,920,132,12,41) -> 160(273,164,1982,183,20,63) -> 202(367,396,2118,454,25,71) -> 65(390,437,2138,520,27,86) -> 3608(414,473,2181,596,34,122) -> 47(585,573,3290,674,42,132) -> 688(645,658,3350,831,50,160) -> 46(673,674,3584,870,58,190) -> 687(737,820,3698,1089,61,201) -> 2955(772,861,3751,1191,64,220) -> 3061(903,879,4960,1242,72,239) -> 45(964,952,5052,1371,76,246) -> 42(1066,1101,5182,1665,79,256) -> 41(1116,1199,5224,1739,84,267) -> 60(1408,1816,5535,2232,90,283) -> 975(1487,2012,5666,2393,94,295) -> 39(1596,2177,5818,2601,102,320) -> 38(1641,2230,5880,2702,110,356) -> 842(1737,2259,6718,2717,120,373) -> 893(1884,3302,6730,3874,122,384) -> 886(1956,3947,6734,4479,124,398) -> 845(2041,4083,6856,4649,128,409) -> 3307(2083,4111,7207,4673,135,434) -> 3306(2099,4149,7233,4708,142,460) -> 3308(2116,4197,7264,4759,150,492) -> 3302(2125,4198,7370,4759,159,534) -> 3304(2263,4249,8497,4787,168,570) -> 3288(2449,5420,8536,6589,170,580) -> 3294(2540,5421,9221,6603,181,604) -> 1142(2693,5497,10907,6630,192,638) -> 1155(2829,5836,11116,7014,199,667) -> 3027(2886,5905,11205,7147,202,679) -> 923(3053,6105,11344,7629,210,704) -> 2026(3153,6606,11359,8265,216,726) -> 1160(3225,6745,11437,8406,221,742) -> 400(3436,6797,13746,8518,228,755) -> 1194(3618,7147,13995,9013,233,775) -> 1193(3849,7312,15505,9141,244,797) -> 872(3934,7445,15650,9369,249,810) -> 1195(4001,7546,15713,9548,254,827) -> 1906(4077,7961,15726,10071,257,841) -> 1911(4219,8180,15880,10413,262,856) -> 873(4280,8204,16412,10475,268,870) -> 1994(4420,8398,16614,10928,271,875) -> 2952(4448,8433,16656,11011,277,911) -> 2949(4649,8842,16906,11319,280,924) -> 4054(4707,8947,16997,11456,288,949) -> 4055(4713,8956,17023,11507,293,967) -> 1838(4816,9182,17139,11840,300,991) -> 2242(4926,9384,17240,12035,307,1017) -> 1839(5108,9760,17495,12408,313,1036) -> 2033(5187,9995,17617,12624,318,1046) -> 2244(5210,10041,17642,12657,326,1071) -> 2240(5286,10137,17767,12929,332,1082) -> 915(5347,10259,17854,13147,335,1090) -> 2234(5434,10447,17979,13328,341,1105) -> 916(5540,10574,18085,13653,346,1114) -> 4222(5540,10574,18085,13653,346,1114), cost = 5540
+Solution is feasible
+------------------------------------------ 
+instances/RENNES.rcsp
+bcAverageDualSolSize 9 9 
+bcAveragePrimalSolSize 9 9 
+bcCountCg 8 
+bcCountCgSpSolverCall 8 
+bcCountCgT1 1 
+bcCountCol 1 
+bcCountMastSol 9 
+bcCountNodeGen 1 
+bcCountNodeProc 1 
+bcCountNodeTreat 1 
+bcCountPrimalSolSize 1 
+bcCountSpSol 8 
+bcEstimTreeSize 0 
+bcMaxDualSpaceSize 2 
+bcMaxIterCg 9 
+bcMaxNbColInMastLp 1 
+bcMaxNbRowInMastLp 2 
+bcMaxPUpd 6 
+bcMaxPrimalSpaceSize 2 
+bcRecBestDb 5540 
+bcRecBestInc 5540 
+bcRecRootDb 5540 
+bcRecRootInc 5540 
+bcRecRootLpVal 5540 
+bcTimeBaP 561.955 & 0h0m5s61t 
+bcTimeCgSpOracle 559.438 & 0h0m5s59t 
+bcTimeColGen 559.636 & 0h0m5s59t 
+bcTimeHeurSpOracle 153.463 & 0h0m1s53t 
+bcTimeMain 607.784 & 0h0m6s7t 
+bcTimeMastMPsol 0.134387 & 0h0m0s0t 
+bcTimeMastPrepareProbConfig 35.7791 & 0h0m0s35t 
+bcTimeRoot 607.744 & 0h0m6s7t 
+bcTimeRootEval 607.744 & 0h0m6s7t 
+bcTimeSetMast 1.51342 & 0h0m0s1t 
+bcTimeSpMPsol 559.033 & 0h0m5s59t 
+bcTimeSpSol 559.056 & 0h0m5s59t 
+bcTimeSpUpdateProb 0.417132 & 0h0m0s0t 
+BaPStat: instances/RENNES.rcsp & 607.784 & 0h0m6s7t  \\ 
+TIME = 0h0m6s7t = 607
+comFileName = .out

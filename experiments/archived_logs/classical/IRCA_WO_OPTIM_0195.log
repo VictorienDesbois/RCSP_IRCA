@@ -1,0 +1,50 @@
+Resource Constrained Shortest Path Application
+instances/ISTANBUL.rcsp
+RCSP Solver
+Parameters:
+Logging: 0
+Optimization: 0
+Tree Heuristic: 0
+source: 4337
+target: 28468
+resource limit: 2147483647
+resource limit: 74775
+resource limit: 85499
+resource limit: 87708
+resource limit: 1002
+resource limit: 3471
+resource limit: 2565
+resource limit: 3353
+Instance instances/ISTANBUL.rcsp loaded.
+Solving an RCSP instance with 39509 vertices, 0 non disposable resources, 8 disposable resources, with source=39507 and target=39508
+max_depth: 121
+vertex: 34111
+Disposable upper guard 0to target t =2147483647
+Disposable upper guard 1to target t =74775
+Disposable upper guard 2to target t =85499
+Disposable upper guard 3to target t =87708
+Disposable upper guard 4to target t =1002
+Disposable upper guard 5to target t =3471
+Disposable upper guard 6to target t =2565
+Disposable upper guard 7to target t =3353
+ | Dijkstra for resource 0
+ | Dijkstra for resource 1
+ | Dijkstra for resource 2
+ | Dijkstra for resource 3
+ | Dijkstra for resource 4
+ | Dijkstra for resource 5
+ | Dijkstra for resource 6
+ | Dijkstra for resource 7
+Dijkstra does not find negative cycles
+ the max delta cost=17174
+Number of steps: 83130
+---
+Path size: 177
+39507 4337 4336 4325 4327 4335 4338 4340 4341 4316 4374 4300 4303 4302 4301 31352 4311 25196 4402 4457 4405 10310 25222 34693 10311 25686 25685 25683 25689 28150 36619 30938 28156 30295 32473 28152 28155 36573 30444 36572 25891 30453 25890 30399 30400 36958 30401 30469 30857 35244 32145 32500 30471 33000 34423 25906 37873 30473 30474 30475 30476 34605 30477 34606 30567 34603 30478 15316 419 15317 30480 30481 30483 30734 30619 30484 30548 31529 30549 29378 6598 29362 6596 31266 29437 6603 6604 420 27886 33586 33817 25407 27690 27967 27762 25381 25406 25632 27941 27887 27733 28014 27693 32900 32902 32901 25799 25802 39208 25798 27484 27577 27609 27513 39169 27440 27586 36586 36585 27552 27551 27604 27522 27460 27493 36587 39159 27463 27578 27481 27515 27478 34692 34689 34690 28219 28250 28178 28236 25812 25813 28188 25814 25844 25845 38072 25849 25848 25854 25847 25862 25861 25859 25858 25860 28373 28439 28320 39260 28307 28381 28356 28419 28374 28433 28270 28352 28301 28378 28363 39233 28591 28631 28488 28469 28468 39508 
+The path is correct.
+Number of comparisons: 46629540
+Queue size: 106608
+
+Pre-computation time: 0.814072
+Computation time: 0.942915
+Total time: 2.15787

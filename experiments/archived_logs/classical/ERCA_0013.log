@@ -1,0 +1,41 @@
+[INFO] input arg[0]=./solvers/ERCA/run_erca
+[INFO] input arg[1]=245
+[INFO] input arg[2]=768
+[INFO] input arg[3]=3600
+[INFO] input arg[4]=4
+[INFO] input arg[5]=instances/RENNES_ERCA/RENNES-c1.gr
+[INFO] input arg[6]=instances/RENNES_ERCA/RENNES-c2.gr
+[INFO] input arg[7]=instances/RENNES_ERCA/RENNES-c3.gr
+[INFO] input arg[8]=instances/RENNES_ERCA/RENNES-c4.gr
+[INFO] input arg[9]=12835
+[INFO] input arg[10]=17781
+[INFO] input arg[11]=15721
+[INFO] input arg[12]=logs/RENNES_instance_3r_3.txt_result.txt
+ get resource limit 12835
+ get resource limit 17781
+ get resource limit 15721
+Running read_graph_file(): 
+cost_fname 0: instances/RENNES_ERCA/RENNES-c1.gr
+cost_fname 1: instances/RENNES_ERCA/RENNES-c2.gr
+cost_fname 2: instances/RENNES_ERCA/RENNES-c3.gr
+cost_fname 3: instances/RENNES_ERCA/RENNES-c4.gr
+p:num_nodes: 4221
+p:num_edges: 8919
+num_nodes: 4221
+num_edges: 8919
+cdims: 4
+[INFO] RunERCA, M=4 time_limit = 3600
+OPEN LIST SIZE: 0
+[INFO] ERCAKd::_PostProcRes...
+[INFO] computation time: 0.000411284
+[INFO] ERCAKd::Search exit.
+Total computation time: 0.035983
+
+===== ERCA result.txt =====
+Results: 
+rt_initHeu: 0.0111591
+rt_search: 0.000411284
+timeout: 0
+N: 0
+
+===== END result.txt =====

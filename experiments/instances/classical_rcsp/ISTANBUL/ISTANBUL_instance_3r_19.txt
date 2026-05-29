@@ -1,0 +1,6 @@
+# Auto-generated experiment instance with tau=0.2
+graph_file instances/ISTANBUL.rcsp
+erca_files instances/ISTANBUL_ERCA/ISTANBUL-c1.gr instances/ISTANBUL_ERCA/ISTANBUL-c2.gr instances/ISTANBUL_ERCA/ISTANBUL-c3.gr instances/ISTANBUL_ERCA/ISTANBUL-c4.gr
+source 24898
+target 27450
+resource_upper_bounds 49884 43897 58077

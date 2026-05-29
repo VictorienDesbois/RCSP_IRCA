@@ -1,0 +1,52 @@
+[INFO] input arg[0]=./solvers/ERCA/run_erca
+[INFO] input arg[1]=6620
+[INFO] input arg[2]=34130
+[INFO] input arg[3]=3600
+[INFO] input arg[4]=6
+[INFO] input arg[5]=instances/ISTANBUL_ERCA/ISTANBUL-c1.gr
+[INFO] input arg[6]=instances/ISTANBUL_ERCA/ISTANBUL-c2.gr
+[INFO] input arg[7]=instances/ISTANBUL_ERCA/ISTANBUL-c3.gr
+[INFO] input arg[8]=instances/ISTANBUL_ERCA/ISTANBUL-c4.gr
+[INFO] input arg[9]=instances/ISTANBUL_ERCA/ISTANBUL-c5.gr
+[INFO] input arg[10]=instances/ISTANBUL_ERCA/ISTANBUL-c6.gr
+[INFO] input arg[11]=73599
+[INFO] input arg[12]=70718
+[INFO] input arg[13]=91999
+[INFO] input arg[14]=905
+[INFO] input arg[15]=3414
+[INFO] input arg[16]=logs/ISTANBUL_instance_5r_10.txt_result.txt
+ get resource limit 73599
+ get resource limit 70718
+ get resource limit 91999
+ get resource limit 905
+ get resource limit 3414
+Running read_graph_file(): 
+cost_fname 0: instances/ISTANBUL_ERCA/ISTANBUL-c1.gr
+cost_fname 1: instances/ISTANBUL_ERCA/ISTANBUL-c2.gr
+cost_fname 2: instances/ISTANBUL_ERCA/ISTANBUL-c3.gr
+cost_fname 3: instances/ISTANBUL_ERCA/ISTANBUL-c4.gr
+cost_fname 4: instances/ISTANBUL_ERCA/ISTANBUL-c5.gr
+cost_fname 5: instances/ISTANBUL_ERCA/ISTANBUL-c6.gr
+p:num_nodes: 39507
+p:num_edges: 103586
+num_nodes: 39507
+num_edges: 103586
+cdims: 6
+[INFO] RunERCA, M=6 time_limit = 3600
+OPEN LIST SIZE: 2158
+[INFO] ERCAKd::_PostProcRes...
+[INFO] computation time: 0.0204096
+[INFO] ERCAKd::Search exit.
+Total computation time: 0.958925
+
+===== ERCA result.txt =====
+Results: 
+rt_initHeu: 0.370328
+rt_search: 0.0204096
+timeout: 0
+N: 1
+Label: 8269
+[22131,73563,70104,91638,818,3027,]
+6620 30012 6621 29511 29942 6622 6623 29649 29608 30572 29518 29547 6624 30563 32966 30564 30566 32969 32971 29900 29992 29891 30569 6627 34545 34544 32963 30870 15316 32962 34607 32042 34605 30473 30723 32502 33097 38022 38771 38772 38021 30901 30471 30399 28155 30452 28152 30446 30449 30461 30460 28154 30943 30277 30942 34697 30940 34699 30283 30282 30945 2055 25236 34704 2056 2048 2042 10313 16558 34089 30934 30935 4237 4374 4227 4222 38768 38767 4221 4219 4224 4220 4210 4211 4229 4640 4639 4636 4633 4635 4637 4772 4853 38384 38385 38386 4784 4778 4800 4803 4786 38391 4798 4808 4811 38415 31365 4821 4812 4828 30302 3954 3887 38403 38569 38404 3961 38402 23987 4861 5494 4864 4863 6517 24008 6522 6153 6162 6145 6147 6150 6500 6480 35078 35079 39444 23993 6052 31835 34130 
+
+===== END result.txt =====

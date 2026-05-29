@@ -1,0 +1,60 @@
+[INFO] input arg[0]=./solvers/ERCA/run_erca
+[INFO] input arg[1]=17360
+[INFO] input arg[2]=26460
+[INFO] input arg[3]=3600
+[INFO] input arg[4]=8
+[INFO] input arg[5]=instances/ISTANBUL_ERCA/ISTANBUL-c1.gr
+[INFO] input arg[6]=instances/ISTANBUL_ERCA/ISTANBUL-c2.gr
+[INFO] input arg[7]=instances/ISTANBUL_ERCA/ISTANBUL-c3.gr
+[INFO] input arg[8]=instances/ISTANBUL_ERCA/ISTANBUL-c4.gr
+[INFO] input arg[9]=instances/ISTANBUL_ERCA/ISTANBUL-c5.gr
+[INFO] input arg[10]=instances/ISTANBUL_ERCA/ISTANBUL-c6.gr
+[INFO] input arg[11]=instances/ISTANBUL_ERCA/ISTANBUL-c7.gr
+[INFO] input arg[12]=instances/ISTANBUL_ERCA/ISTANBUL-c8.gr
+[INFO] input arg[13]=71595
+[INFO] input arg[14]=63044
+[INFO] input arg[15]=90987
+[INFO] input arg[16]=924
+[INFO] input arg[17]=3249
+[INFO] input arg[18]=1435
+[INFO] input arg[19]=2545
+[INFO] input arg[20]=logs/ISTANBUL_instance_7r_10.txt_result.txt
+ get resource limit 71595
+ get resource limit 63044
+ get resource limit 90987
+ get resource limit 924
+ get resource limit 3249
+ get resource limit 1435
+ get resource limit 2545
+Running read_graph_file(): 
+cost_fname 0: instances/ISTANBUL_ERCA/ISTANBUL-c1.gr
+cost_fname 1: instances/ISTANBUL_ERCA/ISTANBUL-c2.gr
+cost_fname 2: instances/ISTANBUL_ERCA/ISTANBUL-c3.gr
+cost_fname 3: instances/ISTANBUL_ERCA/ISTANBUL-c4.gr
+cost_fname 4: instances/ISTANBUL_ERCA/ISTANBUL-c5.gr
+cost_fname 5: instances/ISTANBUL_ERCA/ISTANBUL-c6.gr
+cost_fname 6: instances/ISTANBUL_ERCA/ISTANBUL-c7.gr
+cost_fname 7: instances/ISTANBUL_ERCA/ISTANBUL-c8.gr
+p:num_nodes: 39507
+p:num_edges: 103586
+num_nodes: 39507
+num_edges: 103586
+cdims: 8
+[INFO] RunERCA, M=8 time_limit = 3600
+OPEN LIST SIZE: 2802
+[INFO] ERCAKd::_PostProcRes...
+[INFO] computation time: 0.0405932
+[INFO] ERCAKd::Search exit.
+Total computation time: 1.40394
+
+===== ERCA result.txt =====
+Results: 
+rt_initHeu: 0.568083
+rt_search: 0.0405932
+timeout: 0
+N: 1
+Label: 10243
+[21708,70748,62649,89424,907,3174,1325,2523,]
+17360 4614 4613 3739 3742 3740 3743 31342 17369 3732 17371 17374 17375 3749 31341 17376 17379 3752 25662 1997 30295 2034 2033 2032 2037 2011 2014 2015 2019 2020 35232 25625 25709 25710 17398 37971 36251 19870 19625 19627 35248 19630 11394 19633 21268 11393 38437 38438 33783 32742 23662 23663 21314 21318 11412 32739 11413 21325 32187 32181 32179 36113 23781 36114 38538 21067 21068 25678 25677 30895 38025 39439 38026 36078 30896 31283 30897 31072 38023 30745 32146 32501 30472 34424 25907 37874 30474 30475 30476 30477 34606 30478 34607 30568 34604 30479 15317 420 15318 30481 30482 30484 30735 30620 30485 30549 31530 30550 29379 6599 29363 6597 31267 29438 6604 6605 421 27887 33587 33818 33819 15324 26161 37982 26007 27841 26082 26215 26243 26231 26259 26268 26304 26307 26343 26359 26362 26368 26380 29302 26403 26415 26425 26435 26459 26480 38503 26474 26469 26460 
+
+===== END result.txt =====

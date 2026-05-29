@@ -1,0 +1,44 @@
+Resource Constrained Shortest Path Application
+instances/general_rcsp/RENNES/RENNES_6d_1nd_2.rcsp
+RCSP Solver
+Parameters:
+Logging: 0
+Optimization: 1
+Tree Heuristic: 1
+Instance instances/general_rcsp/RENNES/RENNES_6d_1nd_2.rcsp loaded.
+Solving an RCSP instance with 4225 vertices, 1 non disposable resources, 6 disposable resources, with source=4223 and target=4224
+max_depth: 82
+vertex: 2750
+Disposable upper guard 0to target t =1000000000
+Disposable upper guard 1to target t =116334
+Disposable upper guard 2to target t =151380
+Disposable upper guard 3to target t =157293
+Disposable upper guard 4to target t =3609
+Disposable upper guard 5to target t =11187
+ | Dijkstra for resource 0
+ | Dijkstra for resource 1
+ | Dijkstra for resource 2
+ | Dijkstra for resource 3
+ | Dijkstra for resource 4
+ | Dijkstra for resource 5
+Dijkstra does not find negative cycles
+FIND MANDATORY EDGES:
+Upper bound and lower bound on guards to reach t:
+[1,1]
+mandatory resource id: 0
+838->2746
+PRE-COMPUTE DIST FOR VERTICES OF MANDATORY EDGES:
+mandatory vertices size: 2
+compute non disposable dist for vertices 838 and 2746
+ the max delta cost=3366
+Number of steps: 170
+---
+Path size: 170
+4223 550 3162 862 1423 3059 3056 1534 3643 3237 3239 3232 1528 3789 541 1547 555 4053 1186 2990 872 1908 399 1905 1914 1177 4062 401 3117 3915 4102 4023 3113 398 1281 34 1282 1279 1275 3212 1276 1207 1272 1034 924 945 891 3602 700 567 3603 3035 568 3575 57 1048 2103 1047 3386 382 2106 2810 882 3601 4005 676 234 1978 499 1212 238 237 3628 236 2842 2713 736 2867 2837 2835 889 233 217 2839 3041 3427 216 3616 213 3042 3043 841 833 2745 838 2746 838 2745 833 841 3043 3042 213 3616 216 3427 3041 2838 218 219 1296 186 135 162 166 119 173 713 716 715 724 722 340 278 331 324 111 113 115 3540 2936 3101 198 3207 379 3069 3372 273 581 3373 3348 3351 467 2650 3336 3337 452 2649 2212 1010 2107 1006 1007 1005 4030 3385 1000 999 1009 2988 3720 3454 1832 610 616 617 1797 2677 2675 4224 
+The path is correct.
+Number of comparisons: 5702
+Queue size: 372
+
+Pre-computation time: 0.0808671
+Computation time: 0.000681493
+Total time: 0.114614

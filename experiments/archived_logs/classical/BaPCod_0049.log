@@ -1,0 +1,80 @@
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+GIT VERSION RCSP: 
+GIT BRANCH: 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+VRPSolver v0.6.16, 10/11/2025, © Inria Bordeaux, France, vrpsolver.math.u-bordeaux.fr
+      Corresponds to the solver by Pessoa, Sadykov, Uchoa and Vanderbeck (2020)
+                 Paper: dx.doi.org/10.1007/s10107-020-01523-z
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   BaPCod v0.84, 10/11/2025, © Inria Bordeaux, France, bapcod.math.u-bordeaux.fr 
+           THIS CODE IS PROVIDED AS IS, USE IT AT YOUR OWN RISK
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Solving a classical RCSP instance:
+source = 617
+target = 3630
+resource limits: 10000000 14704 12362 18673 259 902 450 608 
+Fake source edge: 4221->617
+Fake target edge: 3630->4222
+RCSP file loaded: 4223 nodes, 8921 arcs, 8 resources
+End of Model init
+RCSP solver info : size of non-robust cut bitmask in a label is 640 bits
+RCSP solver info: sparse network detected
+Bucket steps were recalculated for graph G_0 : [400000]
+RCSP solver info : non-symmetric case as the reverse arc for 4221->617 does not exist
+Bidirectional border value is initialised to 4.99882e+06
+RCSP solver info : number of forw. reachable buckets / buck. strongly connected components is 109773( 100% ) / 4273( 3.89258% )
+RCSP solver info : number of back. reachable buckets / buck. strongly connected components is 109748( 99.9772% ) / 4248( 3.87069% )
+RCSP solver info: std. label size is 208, ext. label size is 288
+Model is built TIME = 0h0m0s50t = 50
+************************************************************************************************
+**** BaB tree root node
+**** Local DB = -1e+12, global bounds : [ -1e+12 , 1e+12 ], TIME = 0h0m0s50t = 50
+**** 1 open nodes, 0 columns (0 active), 0 dyn. constrs. (0 active), 2 art. vars. (2 active)
+************************************************************************************************
+#<DWph=2> <it=  1> <et=0.54> <Mt= 0.00> <Spt= 0.03> <nCl=  0> <al=0.00> <DB=12000.0000> <Mlp=12000.0000> <PB=1e+12> 
+#<DWph=2> <it=  2> <et=0.58> <Mt= 0.00> <Spt= 0.04> <nCl=  0> <al=0.00> <DB=24000.0000> <Mlp=24000.0000> <PB=1e+12> 
+#<DWph=2> <it=  3> <et=0.62> <Mt= 0.00> <Spt= 0.04> <nCl=  0> <al=0.00> <DB=48000.0000> <Mlp=48000.0000> <PB=1e+12> 
+#<DWph=2> <it=  4> <et=0.66> <Mt= 0.00> <Spt= 0.04> <nCl=  0> <al=0.00> <DB=96000.0000> <Mlp=96000.0000> <PB=1e+12> 
+#<DWph=2> <it=  5> <et=0.70> <Mt= 0.00> <Spt= 0.04> <nCl=  0> <al=0.00> <DB=192000.0000> <Mlp=192000.0000> <PB=1e+12> 
+#<DWph=2> <it=  6> <et=0.74> <Mt= 0.00> <Spt= 0.04> <nCl=  0> <al=0.00> <DB=384000.0000> <Mlp=384000.0000> <PB=1e+12> 
+ Artificial variables in the solution : decreasing phase of stage 
+#<DWph=1> <it=  7> <et=0.82> <Mt= 0.00> <Spt= 0.09> <nCl=  0> <al=0.00> <DB=384000.0000> <Mlp=384000.0000> <PB=1e+12> 
+#<DWph=1> <it=  8> <et=0.91> <Mt= 0.00> <Spt= 0.08> <nCl=  0> <al=0.00> <DB=768000.0000> <Mlp=768000.0000> <PB=1e+12> 
+#<DWph=1> <it=  9> <et=0.98> <Mt= 0.00> <Spt= 0.08> <nCl=  0> <al=0.00> <DB=1536000.0000> <Mlp=1536000.0000> <PB=1e+12> 
+#<DWph=1> <it= 10> <et=1.06> <Mt= 0.00> <Spt= 0.07> <nCl=  0> <al=0.00> <DB=3072000.0000> <Mlp=3072000.0000> <PB=1e+12> 
+#<DWph=1> <it= 11> <et=1.14> <Mt= 0.00> <Spt= 0.08> <nCl=  0> <al=0.00> <DB=6144000.0000> <Mlp=6144000.0000> <PB=1e+12> 
+#<DWph=1> <it= 12> <et=1.22> <Mt= 0.00> <Spt= 0.08> <nCl=  0> <al=0.00> <DB=12288000.0000> <Mlp=12288000.0000> <PB=1e+12> 
+ Artificial variables in the solution : decreasing phase of stage 
+#    RCSP exact solver info for graph G_0 : TT = 3.62477, pt = 0.004555, dt = 3.61796, ct = 0.000144, ndl = 405713', bdl = 463656', odf = 455025', bdch = 287811272', odch = 0', lcp = 73114887'
+<DWph=0> <it= 13> <et=4.85> <Mt= 0.00> <Spt= 3.63> <nCl=  0> <al=0.00> <DB=12288000.0000> <Mlp=12288000.0000> <PB=1e+12> 
+#    RCSP exact solver info for graph G_0 : TT = 3.54881, pt = 0.004719, dt = 3.54185, ct = 0.000141, ndl = 405713', bdl = 463656', odf = 455025', bdch = 287811272', odch = 0', lcp = 73114887'
+<DWph=0> <it= 14> <et=8.42> <Mt= 0.00> <Spt= 3.57> <nCl=  0> <al=0.00> <DB=24576000.0000> <Mlp=24576000.0000> <PB=1e+12> 
+#    RCSP exact solver info for graph G_0 : TT = 3.57411, pt = 0.004707, dt = 3.56707, ct = 0.000143, ndl = 405713', bdl = 463656', odf = 455025', bdch = 287811272', odch = 0', lcp = 73114887'
+<DWph=0> <it= 15> <et=12.01> <Mt= 0.00> <Spt= 3.59> <nCl=  0> <al=0.00> <DB=49152000.0000> <Mlp=49152000.0000> <PB=1e+12> 
+#    RCSP exact solver info for graph G_0 : TT = 3.55226, pt = 0.004726, dt = 3.54529, ct = 0.000156, ndl = 405713', bdl = 463656', odf = 455025', bdch = 287811272', odch = 0', lcp = 73114887'
+<DWph=0> <it= 16> <et=15.58> <Mt= 0.00> <Spt= 3.57> <nCl=  0> <al=0.00> <DB=98304000.0000> <Mlp=98304000.0000> <PB=1e+12> 
+#    RCSP exact solver info for graph G_0 : TT = 3.56871, pt = 0.005361, dt = 3.5607, ct = 0.000141, ndl = 405713', bdl = 463656', odf = 455025', bdch = 287811272', odch = 0', lcp = 73114887'
+<DWph=0> <it= 17> <et=19.17> <Mt= 0.00> <Spt= 3.59> <nCl=  0> <al=0.00> <DB=196608000.0000> <Mlp=196608000.0000> <PB=1e+12> 
+#    RCSP exact solver info for graph G_0 : TT = 3.57596, pt = 0.004886, dt = 3.56884, ct = 0.000141, ndl = 405713', bdl = 463656', odf = 455025', bdch = 287811272', odch = 0', lcp = 73114887'
+<DWph=0> <it= 18> <et=22.77> <Mt= 0.00> <Spt= 3.60> <nCl=  0> <al=0.00> <DB=393216000.0000> <Mlp=393216000.0000> <PB=1e+12> 
+  MaxNbOfPenaltiesUpdates is reached : do switch to pure phase 1 
+    RCSP exact solver info for graph G_0 : TT = 3.28357, pt = 0.004666, dt = 3.27671, ct = 0.000141, ndl = 479938', bdl = 436943', odf = 479937', bdch = 390691200', odch = 0', lcp = 0'
+<DWph=0> <it= 19> <et=26.07> <Mt= 0.00> <Spt= 3.30> <nCl=  0> <al=0.00> <DB=393216000.0000> <Mlp=393216000.0000> <PB=1e+12> 
+Pure phase I determined infeasibility
+RCSP solver dynamic params and stats :  bidir.bord. = 6.32367e+06 aver.obdmd = 24.9884 aver.buck.num. = 25.9941
+@@ 1 0 1e+12 3.52563 3.61811 96.1552 26.07
+Bucket graph for G_0 is regenerated as bucket steps were adjusted for 4223 vertices
+RCSP solver info : number of forw. reachable buckets / buck. strongly connected components is 215323( 100% ) / 4323( 2.00768% )
+RCSP solver info : number of back. reachable buckets / buck. strongly connected components is 215273( 99.9768% ) / 4273( 1.98492% )
+446004 forw. buck. arcs remain (98.0399% from max.) + 0 jump buck. arcs, 446004 back. buck. arcs remain (98.0399% from max.) + 0 jump buck. arcs
+ColGenEvalAlg final dual bound: 1e+12 (rounded: 1e+12)
+************************************************************************************************
+Search is finished, global bounds : [ -1e+12 , 1e+12 ], TIME = 0h0m26s65t = 2665
+************************************************************************************************
+search time: 26.5165
+
+=== Solution Structure ===
+ERROR !!! THERE IS NO SUBSOLUTION
+==========================
+
+SolutionPtr::cost: undefined solution

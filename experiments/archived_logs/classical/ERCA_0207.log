@@ -1,0 +1,57 @@
+[INFO] input arg[0]=./solvers/ERCA/run_erca
+[INFO] input arg[1]=3021
+[INFO] input arg[2]=2697
+[INFO] input arg[3]=3600
+[INFO] input arg[4]=8
+[INFO] input arg[5]=instances/RENNES_ERCA/RENNES-c1.gr
+[INFO] input arg[6]=instances/RENNES_ERCA/RENNES-c2.gr
+[INFO] input arg[7]=instances/RENNES_ERCA/RENNES-c3.gr
+[INFO] input arg[8]=instances/RENNES_ERCA/RENNES-c4.gr
+[INFO] input arg[9]=instances/RENNES_ERCA/RENNES-c5.gr
+[INFO] input arg[10]=instances/RENNES_ERCA/RENNES-c6.gr
+[INFO] input arg[11]=instances/RENNES_ERCA/RENNES-c7.gr
+[INFO] input arg[12]=instances/RENNES_ERCA/RENNES-c8.gr
+[INFO] input arg[13]=21063
+[INFO] input arg[14]=19852
+[INFO] input arg[15]=26052
+[INFO] input arg[16]=590
+[INFO] input arg[17]=2122
+[INFO] input arg[18]=1505
+[INFO] input arg[19]=993
+[INFO] input arg[20]=logs/RENNES_instance_7r_47.txt_result.txt
+ get resource limit 21063
+ get resource limit 19852
+ get resource limit 26052
+ get resource limit 590
+ get resource limit 2122
+ get resource limit 1505
+ get resource limit 993
+Running read_graph_file(): 
+cost_fname 0: instances/RENNES_ERCA/RENNES-c1.gr
+cost_fname 1: instances/RENNES_ERCA/RENNES-c2.gr
+cost_fname 2: instances/RENNES_ERCA/RENNES-c3.gr
+cost_fname 3: instances/RENNES_ERCA/RENNES-c4.gr
+cost_fname 4: instances/RENNES_ERCA/RENNES-c5.gr
+cost_fname 5: instances/RENNES_ERCA/RENNES-c6.gr
+cost_fname 6: instances/RENNES_ERCA/RENNES-c7.gr
+cost_fname 7: instances/RENNES_ERCA/RENNES-c8.gr
+p:num_nodes: 4221
+p:num_edges: 8919
+num_nodes: 4221
+num_edges: 8919
+cdims: 8
+[INFO] RunERCA, M=8 time_limit = 3600
+OPEN LIST SIZE: 0
+[INFO] ERCAKd::_PostProcRes...
+[INFO] computation time: 2.79477
+[INFO] ERCAKd::Search exit.
+Total computation time: 2.92875
+
+===== ERCA result.txt =====
+Results: 
+rt_initHeu: 0.0239222
+rt_search: 2.79477
+timeout: 0
+N: 0
+
+===== END result.txt =====

@@ -1,0 +1,38 @@
+Resource Constrained Shortest Path Application
+instances/RENNES.rcsp
+RCSP Solver
+Parameters:
+Logging: 0
+Optimization: 0
+Tree Heuristic: 0
+source: 3763
+target: 1022
+resource limit: 2147483647
+resource limit: 8629
+resource limit: 17934
+resource limit: 11120
+Instance instances/RENNES.rcsp loaded.
+Solving an RCSP instance with 4223 vertices, 0 non disposable resources, 4 disposable resources, with source=4221 and target=4222
+max_depth: 95
+vertex: 552
+Disposable upper guard 0to target t =2147483647
+Disposable upper guard 1to target t =8629
+Disposable upper guard 2to target t =17934
+Disposable upper guard 3to target t =11120
+ | Dijkstra for resource 0
+ | Dijkstra for resource 1
+ | Dijkstra for resource 2
+ | Dijkstra for resource 3
+Dijkstra does not find negative cycles
+ the max delta cost=4136
+Number of steps: 87
+---
+Path size: 48
+4221 3763 3837 315 3038 3845 3846 304 3498 3878 1576 303 302 3633 225 2702 221 3474 3473 3702 3664 128 261 1359 3991 3931 236 194 3544 2935 3550 3545 3549 2936 3101 198 3207 379 3069 3372 3367 3362 2596 3370 1021 1024 1022 4222 
+The path is correct.
+Number of comparisons: 1081
+Queue size: 69
+
+Pre-computation time: 0.0285792
+Computation time: 0.000175711
+Total time: 0.0470291

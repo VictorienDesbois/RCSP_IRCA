@@ -1,0 +1,51 @@
+Resource Constrained Shortest Path Application
+instances/general_rcsp/RENNES/RENNES_8d_5nd_0.rcsp
+RCSP Solver
+Parameters:
+Logging: 0
+Optimization: 1
+Tree Heuristic: 0
+Instance instances/general_rcsp/RENNES/RENNES_8d_5nd_0.rcsp loaded.
+Solving an RCSP instance with 4225 vertices, 5 non disposable resources, 8 disposable resources, with source=4223 and target=4224
+max_depth: 90
+vertex: 2251
+Disposable upper guard 0to target t =1000000000
+Disposable upper guard 1to target t =211800
+Disposable upper guard 2to target t =230380
+Disposable upper guard 3to target t =265020
+Disposable upper guard 4to target t =8420
+Disposable upper guard 5to target t =26840
+Disposable upper guard 6to target t =40
+Disposable upper guard 7to target t =16560
+ | Dijkstra for resource 0
+ | Dijkstra for resource 1
+ | Dijkstra for resource 2
+ | Dijkstra for resource 3
+ | Dijkstra for resource 4
+ | Dijkstra for resource 5
+ | Dijkstra for resource 6
+ | Dijkstra for resource 7
+Dijkstra does not find negative cycles
+FIND MANDATORY EDGES:
+Upper bound and lower bound on guards to reach t:
+[1,1]
+[1,1]
+[1,1]
+[1,1]
+[4,4]
+mandatory resource id: 0
+mandatory resource id: 1
+mandatory resource id: 2
+mandatory resource id: 3
+mandatory resource id: 4
+4012->3967
+1254->1262
+1999->3810
+3817->3323
+PRE-COMPUTE DIST FOR VERTICES OF MANDATORY EDGES:
+mandatory vertices size: 8
+compute non disposable dist for vertices 4012 and 3967
+compute non disposable dist for vertices 1254 and 1262
+compute non disposable dist for vertices 1999 and 3810
+compute non disposable dist for vertices 3817 and 3323
+ the max delta cost=3366

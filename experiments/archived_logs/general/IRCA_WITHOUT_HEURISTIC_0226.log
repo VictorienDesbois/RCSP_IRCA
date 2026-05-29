@@ -1,0 +1,32 @@
+Resource Constrained Shortest Path Application
+instances/general_rcsp/NEWYORK/NEWYORK_4d_0nd_1.rcsp
+RCSP Solver
+Parameters:
+Logging: 0
+Optimization: 1
+Tree Heuristic: 0
+Instance instances/general_rcsp/NEWYORK/NEWYORK_4d_0nd_1.rcsp loaded.
+Solving an RCSP instance with 10002 vertices, 0 non disposable resources, 4 disposable resources, with source=10000 and target=10001
+max_depth: 67
+vertex: 2906
+Disposable upper guard 0to target t =1000000000
+Disposable upper guard 1to target t =18415
+Disposable upper guard 2to target t =375235
+Disposable upper guard 3to target t =267410
+ | Dijkstra for resource 0
+ | Dijkstra for resource 1
+ | Dijkstra for resource 2
+ | Dijkstra for resource 3
+Dijkstra does not find negative cycles
+ the max delta cost=26273
+Number of steps: 110
+---
+Path size: 110
+10000 6622 6621 6610 6611 6612 8090 8091 9801 170 6575 6580 181 7035 159 6699 9488 9996 6399 6392 8134 6395 7026 6692 8083 8079 6319 7580 6214 6215 6424 6426 7836 9585 9140 7826 7051 2954 7482 9781 9780 6428 4567 4228 7477 6431 7476 4482 4434 7823 6432 6434 7965 7468 6453 6452 7736 6451 6450 490 4630 9122 1522 1532 7464 3273 7453 4231 1455 1231 7459 2320 7454 4631 9466 2993 1336 4248 6861 4965 9828 9132 4795 4574 4573 4572 4571 4570 4569 8455 8451 2479 2480 2481 2482 2124 2484 7234 6808 6811 2485 2486 2487 8180 6868 8190 3325 1172 685 10001 
+The path is correct.
+Number of comparisons: 2228
+Queue size: 225
+
+Pre-computation time: 0.115916
+Computation time: 0.000519438
+Total time: 0.174417

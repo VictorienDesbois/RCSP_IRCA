@@ -1,0 +1,52 @@
+[INFO] input arg[0]=./solvers/ERCA/run_erca
+[INFO] input arg[1]=2405
+[INFO] input arg[2]=3562
+[INFO] input arg[3]=3600
+[INFO] input arg[4]=6
+[INFO] input arg[5]=instances/RENNES_ERCA/RENNES-c1.gr
+[INFO] input arg[6]=instances/RENNES_ERCA/RENNES-c2.gr
+[INFO] input arg[7]=instances/RENNES_ERCA/RENNES-c3.gr
+[INFO] input arg[8]=instances/RENNES_ERCA/RENNES-c4.gr
+[INFO] input arg[9]=instances/RENNES_ERCA/RENNES-c5.gr
+[INFO] input arg[10]=instances/RENNES_ERCA/RENNES-c6.gr
+[INFO] input arg[11]=25814
+[INFO] input arg[12]=33895
+[INFO] input arg[13]=31605
+[INFO] input arg[14]=826
+[INFO] input arg[15]=2934
+[INFO] input arg[16]=logs/RENNES_instance_5r_10.txt_result.txt
+ get resource limit 25814
+ get resource limit 33895
+ get resource limit 31605
+ get resource limit 826
+ get resource limit 2934
+Running read_graph_file(): 
+cost_fname 0: instances/RENNES_ERCA/RENNES-c1.gr
+cost_fname 1: instances/RENNES_ERCA/RENNES-c2.gr
+cost_fname 2: instances/RENNES_ERCA/RENNES-c3.gr
+cost_fname 3: instances/RENNES_ERCA/RENNES-c4.gr
+cost_fname 4: instances/RENNES_ERCA/RENNES-c5.gr
+cost_fname 5: instances/RENNES_ERCA/RENNES-c6.gr
+p:num_nodes: 4221
+p:num_edges: 8919
+num_nodes: 4221
+num_edges: 8919
+cdims: 6
+[INFO] RunERCA, M=6 time_limit = 3600
+OPEN LIST SIZE: 1264
+[INFO] ERCAKd::_PostProcRes...
+[INFO] computation time: 0.00825964
+[INFO] ERCAKd::Search exit.
+Total computation time: 0.058979
+
+===== ERCA result.txt =====
+Results: 
+rt_initHeu: 0.016243
+rt_search: 0.00825964
+timeout: 0
+N: 1
+Label: 4298
+[10343,25793,32816,31411,793,2827,]
+2405 2407 2397 2394 813 2413 3258 3267 4195 3642 2633 490 3770 3010 2993 4068 2300 2303 1822 1544 1824 1406 3064 1818 1402 1403 1512 1513 1404 2025 3786 1550 832 2005 1198 1187 2991 873 1909 400 1906 1915 1178 4063 402 3742 3115 4023 4052 3116 3881 1282 1281 1499 2966 2417 2418 2331 2332 398 1279 2286 3388 3389 3391 1566 3817 3191 3190 1490 1046 756 2667 1570 1111 1112 3125 2814 1113 1114 2342 1409 1115 1116 1117 4017 1759 2552 1118 434 2548 2545 438 435 446 436 2547 2148 2531 2530 439 2656 2654 441 442 3903 3900 3902 3901 2351 2458 448 3378 3380 3377 3376 3375 3383 449 3537 450 998 999 1000 1010 2989 3721 3455 1833 1797 1795 2823 3562 
+
+===== END result.txt =====

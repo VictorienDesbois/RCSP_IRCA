@@ -1,0 +1,33 @@
+Resource Constrained Shortest Path Application
+instances/ISTANBUL.rcsp
+RCSP Solver
+Parameters:
+Logging: 0
+Optimization: 0
+Tree Heuristic: 0
+source: 17335
+target: 30072
+resource limit: 2147483647
+resource limit: 80330
+resource limit: 82729
+resource limit: 97408
+resource limit: 1281
+resource limit: 4567
+Instance instances/ISTANBUL.rcsp loaded.
+Solving an RCSP instance with 39509 vertices, 0 non disposable resources, 6 disposable resources, with source=39507 and target=39508
+max_depth: 134
+vertex: 7364
+Disposable upper guard 0to target t =2147483647
+Disposable upper guard 1to target t =80330
+Disposable upper guard 2to target t =82729
+Disposable upper guard 3to target t =97408
+Disposable upper guard 4to target t =1281
+Disposable upper guard 5to target t =4567
+ | Dijkstra for resource 0
+ | Dijkstra for resource 1
+ | Dijkstra for resource 2
+ | Dijkstra for resource 3
+ | Dijkstra for resource 4
+ | Dijkstra for resource 5
+Dijkstra does not find negative cycles
+ the max delta cost=17174

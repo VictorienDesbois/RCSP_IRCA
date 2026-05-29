@@ -1,0 +1,48 @@
+Resource Constrained Shortest Path Application
+instances/general_rcsp/NEWYORK/NEWYORK_6d_2nd_0.rcsp
+RCSP Solver
+Parameters:
+Logging: 0
+Optimization: 1
+Tree Heuristic: 1
+Instance instances/general_rcsp/NEWYORK/NEWYORK_6d_2nd_0.rcsp loaded.
+Solving an RCSP instance with 10002 vertices, 2 non disposable resources, 6 disposable resources, with source=10000 and target=10001
+max_depth: 65
+vertex: 2906
+Disposable upper guard 0to target t =1000000000
+Disposable upper guard 1to target t =44682
+Disposable upper guard 2to target t =838420
+Disposable upper guard 3to target t =641179
+Disposable upper guard 4to target t =1005125
+Disposable upper guard 5to target t =451
+ | Dijkstra for resource 0
+ | Dijkstra for resource 1
+ | Dijkstra for resource 2
+ | Dijkstra for resource 3
+ | Dijkstra for resource 4
+ | Dijkstra for resource 5
+Dijkstra does not find negative cycles
+FIND MANDATORY EDGES:
+Upper bound and lower bound on guards to reach t:
+[1,1]
+[1,1]
+mandatory resource id: 0
+mandatory resource id: 1
+5673->5401
+4745->9331
+PRE-COMPUTE DIST FOR VERTICES OF MANDATORY EDGES:
+mandatory vertices size: 4
+compute non disposable dist for vertices 5673 and 5401
+compute non disposable dist for vertices 4745 and 9331
+ the max delta cost=28430
+Number of steps: 299619
+---
+Path size: 140
+10000 9771 7574 6603 7713 6572 6623 259 154 6580 181 7028 6582 6379 8073 6387 8076 8068 6388 6521 6523 9270 6516 8905 9111 8904 7820 7822 7817 7818 4096 1197 9073 2060 2059 2058 4511 2903 5220 9328 9330 4745 9331 4745 9330 9328 5220 2903 4511 2058 2059 2060 9073 1197 4096 7818 7817 7821 6519 6518 6517 8086 8080 6291 8007 8006 6290 8197 8198 7112 6296 6295 7110 7712 4679 6770 6258 6773 8990 8991 8103 6223 6226 7079 7104 7102 7103 6236 2039 2038 2037 3046 3045 5672 4850 5673 5401 5673 4850 5672 3045 3046 2037 2038 2039 6236 6320 9788 6233 8981 6245 6270 6251 7998 6244 7988 7987 6313 7989 7990 7581 8064 6693 6694 6697 8062 6350 6349 6348 7060 8700 1510 1509 4441 8200 9729 9728 8238 8241 10001 
+The path is correct.
+Number of comparisons: 172854607
+Queue size: 52554
+
+Pre-computation time: 0.25672
+Computation time: 3.40707
+Total time: 3.78675

@@ -1,0 +1,48 @@
+Resource Constrained Shortest Path Application
+instances/general_rcsp/NEWYORK/NEWYORK_8d_1nd_3.rcsp
+RCSP Solver
+Parameters:
+Logging: 0
+Optimization: 1
+Tree Heuristic: 1
+Instance instances/general_rcsp/NEWYORK/NEWYORK_8d_1nd_3.rcsp loaded.
+Solving an RCSP instance with 10002 vertices, 1 non disposable resources, 8 disposable resources, with source=10000 and target=10001
+max_depth: 66
+vertex: 2906
+Disposable upper guard 0to target t =1000000000
+Disposable upper guard 1to target t =37147
+Disposable upper guard 2to target t =783794
+Disposable upper guard 3to target t =538384
+Disposable upper guard 4to target t =914254
+Disposable upper guard 5to target t =660
+Disposable upper guard 6to target t =39215
+Disposable upper guard 7to target t =0
+ | Dijkstra for resource 0
+ | Dijkstra for resource 1
+ | Dijkstra for resource 2
+ | Dijkstra for resource 3
+ | Dijkstra for resource 4
+ | Dijkstra for resource 5
+ | Dijkstra for resource 6
+ | Dijkstra for resource 7
+Dijkstra does not find negative cycles
+FIND MANDATORY EDGES:
+Upper bound and lower bound on guards to reach t:
+[1,1]
+mandatory resource id: 0
+1554->1555
+PRE-COMPUTE DIST FOR VERTICES OF MANDATORY EDGES:
+mandatory vertices size: 2
+compute non disposable dist for vertices 1554 and 1555
+ the max delta cost=28430
+Number of steps: 924070
+---
+Path size: 121
+10000 6737 235 234 8923 7664 169 7666 149 7533 6374 5738 5745 6362 6365 6354 6359 6356 8071 6353 6387 8076 8068 6388 6517 8086 8080 6291 6298 6220 6216 7582 6307 7042 7204 7205 9949 6327 7306 7307 7308 8110 8111 587 2153 1300 1299 1298 2772 1848 1817 1818 1536 1555 1554 1555 1536 1818 1817 1816 969 7903 7310 4148 8109 8110 7308 7307 7306 6327 9949 7205 7204 7042 6307 7582 6212 6215 6424 6420 6351 6345 6346 6347 9437 8697 8700 1510 1509 7058 1508 1507 1506 6872 6871 4869 9496 9498 9271 2718 8317 8701 8199 2656 9257 6904 8758 2654 8719 8725 8731 8735 8738 3762 9283 1628 1368 1369 3657 8751 10001 
+The path is correct.
+Number of comparisons: 1290753925
+Queue size: 466695
+
+Pre-computation time: 0.354488
+Computation time: 7.21559
+Total time: 7.81738

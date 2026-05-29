@@ -1,0 +1,48 @@
+Resource Constrained Shortest Path Application
+instances/general_rcsp/ISTANBUL/ISTANBUL_8d_1nd_1.rcsp
+RCSP Solver
+Parameters:
+Logging: 0
+Optimization: 1
+Tree Heuristic: 1
+Instance instances/general_rcsp/ISTANBUL/ISTANBUL_8d_1nd_1.rcsp loaded.
+Solving an RCSP instance with 10002 vertices, 1 non disposable resources, 8 disposable resources, with source=10000 and target=10001
+max_depth: 60
+vertex: 4170
+Disposable upper guard 0to target t =1000000000
+Disposable upper guard 1to target t =226633
+Disposable upper guard 2to target t =398090
+Disposable upper guard 3to target t =251614
+Disposable upper guard 4to target t =2310
+Disposable upper guard 5to target t =7348
+Disposable upper guard 6to target t =3047
+Disposable upper guard 7to target t =20746
+ | Dijkstra for resource 0
+ | Dijkstra for resource 1
+ | Dijkstra for resource 2
+ | Dijkstra for resource 3
+ | Dijkstra for resource 4
+ | Dijkstra for resource 5
+ | Dijkstra for resource 6
+ | Dijkstra for resource 7
+Dijkstra does not find negative cycles
+FIND MANDATORY EDGES:
+Upper bound and lower bound on guards to reach t:
+[1,1]
+mandatory resource id: 0
+1099->1127
+PRE-COMPUTE DIST FOR VERTICES OF MANDATORY EDGES:
+mandatory vertices size: 2
+compute non disposable dist for vertices 1099 and 1127
+ the max delta cost=15034
+Number of steps: 331
+---
+Path size: 161
+10000 4789 4783 7998 4778 4852 8193 21 25 24 4760 4762 4761 66 65 52 8219 51 50 49 40 41 6288 8417 8412 43 8154 133 132 6185 79 654 5181 5162 5138 5117 5128 5061 8921 85 8942 7877 5345 7867 7859 5611 8009 8923 8348 211 5595 5450 5578 5441 5575 5432 5545 90 9126 5414 5412 5408 5404 9127 636 5398 5365 7577 3290 3291 4618 4601 3292 4603 4605 4607 3293 3294 4668 4648 4650 4654 4669 4665 4664 2611 8723 1435 1967 1969 1968 1974 1518 1517 1973 1530 1500 1499 1490 8607 1502 1487 13 19 16 8492 1075 1126 9081 1099 1127 1099 9081 1126 1075 8492 16 30 1025 1024 1022 937 1014 1010 8240 1021 1018 1040 2116 8736 1039 1521 9688 806 9686 798 4845 9657 501 506 505 504 8120 8252 8104 8137 8469 8101 8103 9644 8177 8179 8208 6676 2587 8443 9121 8432 2582 8444 10001 
+The path is correct.
+Number of comparisons: 11536
+Queue size: 695
+
+Pre-computation time: 0.325918
+Computation time: 0.00145239
+Total time: 0.42498

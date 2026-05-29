@@ -1,0 +1,40 @@
+Resource Constrained Shortest Path Application
+instances/general_rcsp/ISTANBUL/ISTANBUL_4d_1nd_3.rcsp
+RCSP Solver
+Parameters:
+Logging: 0
+Optimization: 1
+Tree Heuristic: 1
+Instance instances/general_rcsp/ISTANBUL/ISTANBUL_4d_1nd_3.rcsp loaded.
+Solving an RCSP instance with 10002 vertices, 1 non disposable resources, 4 disposable resources, with source=10000 and target=10001
+max_depth: 57
+vertex: 7191
+Disposable upper guard 0to target t =1000000000
+Disposable upper guard 1to target t =167048
+Disposable upper guard 2to target t =229544
+Disposable upper guard 3to target t =187614
+ | Dijkstra for resource 0
+ | Dijkstra for resource 1
+ | Dijkstra for resource 2
+ | Dijkstra for resource 3
+Dijkstra does not find negative cycles
+FIND MANDATORY EDGES:
+Upper bound and lower bound on guards to reach t:
+[1,1]
+mandatory resource id: 0
+5639->5649
+PRE-COMPUTE DIST FOR VERTICES OF MANDATORY EDGES:
+mandatory vertices size: 2
+compute non disposable dist for vertices 5639 and 5649
+ the max delta cost=15034
+Number of steps: 199
+---
+Path size: 199
+10000 1353 1299 1297 1352 1310 1309 1329 4832 4831 4830 4838 0 29 9642 28 9657 4845 798 1708 7419 796 7420 1704 1702 1701 1700 1694 1699 1698 1659 1925 1655 1671 8304 1903 8810 1902 4880 1898 9013 1949 1944 180 33 9690 1652 7888 7885 8726 8889 7844 9632 9965 6806 6791 9255 8893 4795 7864 2722 8781 6750 6747 2721 8200 7918 4805 4802 9254 7026 7029 7031 7032 4803 7035 7036 7037 7038 7039 7040 8862 8861 8860 8865 8863 7028 7015 7020 9261 209 9251 8355 5436 210 5437 639 5434 5435 640 5427 5428 5429 5431 5432 5545 90 5416 5520 5522 5525 5527 5528 5529 5530 5531 8010 660 5516 86 9122 5501 102 579 7651 5678 5674 5670 5664 5660 5650 5646 5619 5628 5631 5639 5649 5654 5662 8951 7650 5679 5680 5682 99 5689 658 5514 659 8930 8937 5558 8936 8086 5205 5600 5225 5243 5258 84 8577 8578 8925 8579 8576 82 9425 5117 5138 5162 5181 654 79 6185 132 133 8154 43 8412 8417 6288 9317 8589 42 8411 9316 45 9627 72 71 70 69 68 67 4730 8433 4729 26 10001 
+The path is correct.
+Number of comparisons: 4416
+Queue size: 407
+
+Pre-computation time: 0.230616
+Computation time: 0.00100407
+Total time: 0.303624

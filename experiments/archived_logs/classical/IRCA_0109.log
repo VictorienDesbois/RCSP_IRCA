@@ -1,0 +1,49 @@
+Resource Constrained Shortest Path Application
+source: 33392
+target: 7424
+Upper bound: 2147483647
+Upper bound: 53737
+Upper bound: 59467
+Upper bound: 67760
+Upper bound: 932
+Upper bound: 3492
+Upper bound: 1645
+Upper bound: 2549
+RCSP Solver
+Solving the instance instances/ISTANBUL.rcsp
+Instance instances/ISTANBUL.rcsp loaded.
+Solving an RCSP instance with 39509 vertices, 0 non disposable resources, 8 disposable resources, with source=39507 and target=39508
+number of disposable resources: 8
+nb vertices: 39509
+39507
+max_depth: 111
+vertex: 7364
+Upper bound to target 0=2147483647
+Upper bound to target 1=53737
+Upper bound to target 2=59467
+Upper bound to target 3=67760
+Upper bound to target 4=932
+Upper bound to target 5=3492
+Upper bound to target 6=1645
+Upper bound to target 7=2549
+ | Dijkstra for resource 0
+ | Dijkstra for resource 1
+ | Dijkstra for resource 2
+ | Dijkstra for resource 3
+ | Dijkstra for resource 4
+ | Dijkstra for resource 5
+ | Dijkstra for resource 6
+ | Dijkstra for resource 7
+Dijkstra does not find negative cycles
+ the max delta cost=20871
+Number of steps: 767981
+---
+Path size: 0
+
+The path is correct.
+Number of comparisons: 1167884333
+Queue size: 0
+
+Pre-computation time: 0.842505
+Computation time: 12.0832
+Total time: 13.2377

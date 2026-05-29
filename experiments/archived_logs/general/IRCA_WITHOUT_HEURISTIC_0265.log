@@ -1,0 +1,52 @@
+Resource Constrained Shortest Path Application
+instances/general_rcsp/NEWYORK/NEWYORK_6d_3nd_0.rcsp
+RCSP Solver
+Parameters:
+Logging: 0
+Optimization: 1
+Tree Heuristic: 0
+Instance instances/general_rcsp/NEWYORK/NEWYORK_6d_3nd_0.rcsp loaded.
+Solving an RCSP instance with 10002 vertices, 3 non disposable resources, 6 disposable resources, with source=10000 and target=10001
+max_depth: 68
+vertex: 2906
+Disposable upper guard 0to target t =1000000000
+Disposable upper guard 1to target t =47892
+Disposable upper guard 2to target t =992589
+Disposable upper guard 3to target t =663546
+Disposable upper guard 4to target t =1160835
+Disposable upper guard 5to target t =832
+ | Dijkstra for resource 0
+ | Dijkstra for resource 1
+ | Dijkstra for resource 2
+ | Dijkstra for resource 3
+ | Dijkstra for resource 4
+ | Dijkstra for resource 5
+Dijkstra does not find negative cycles
+FIND MANDATORY EDGES:
+Upper bound and lower bound on guards to reach t:
+[1,1]
+[1,1]
+[1,1]
+mandatory resource id: 0
+mandatory resource id: 1
+mandatory resource id: 2
+5062->5061
+5298->4147
+47->72
+PRE-COMPUTE DIST FOR VERTICES OF MANDATORY EDGES:
+mandatory vertices size: 6
+compute non disposable dist for vertices 5062 and 5061
+compute non disposable dist for vertices 5298 and 4147
+compute non disposable dist for vertices 47 and 72
+ the max delta cost=28430
+Number of steps: 3
+---
+Path size: 0
+
+The path is correct.
+Number of comparisons: 30
+Queue size: 0
+
+Pre-computation time: 0.300533
+Computation time: 0.000235794
+Total time: 0.388956

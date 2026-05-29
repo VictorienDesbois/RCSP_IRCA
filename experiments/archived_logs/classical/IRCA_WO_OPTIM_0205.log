@@ -1,0 +1,27 @@
+Resource Constrained Shortest Path Application
+instances/NEWYORK.rcsp
+RCSP Solver
+Parameters:
+Logging: 0
+Optimization: 0
+Tree Heuristic: 0
+source: 183848
+target: 187329
+resource limit: 2147483647
+resource limit: 3382
+resource limit: 84220
+resource limit: 72168
+Instance instances/NEWYORK.rcsp loaded.
+Solving an RCSP instance with 219220 vertices, 0 non disposable resources, 4 disposable resources, with source=219218 and target=219219
+max_depth: 139
+vertex: 42239
+Disposable upper guard 0to target t =2147483647
+Disposable upper guard 1to target t =3382
+Disposable upper guard 2to target t =84220
+Disposable upper guard 3to target t =72168
+ | Dijkstra for resource 0
+ | Dijkstra for resource 1
+ | Dijkstra for resource 2
+ | Dijkstra for resource 3
+Dijkstra does not find negative cycles
+ the max delta cost=33758

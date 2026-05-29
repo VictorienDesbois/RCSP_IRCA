@@ -1,0 +1,36 @@
+Resource Constrained Shortest Path Application
+instances/general_rcsp/RENNES/RENNES_6d_0nd_4.rcsp
+RCSP Solver
+Parameters:
+Logging: 0
+Optimization: 1
+Tree Heuristic: 0
+Instance instances/general_rcsp/RENNES/RENNES_6d_0nd_4.rcsp loaded.
+Solving an RCSP instance with 4225 vertices, 0 non disposable resources, 6 disposable resources, with source=4223 and target=4224
+max_depth: 85
+vertex: 3526
+Disposable upper guard 0to target t =1000000000
+Disposable upper guard 1to target t =85225
+Disposable upper guard 2to target t =68439
+Disposable upper guard 3to target t =105819
+Disposable upper guard 4to target t =3115
+Disposable upper guard 5to target t =10332
+ | Dijkstra for resource 0
+ | Dijkstra for resource 1
+ | Dijkstra for resource 2
+ | Dijkstra for resource 3
+ | Dijkstra for resource 4
+ | Dijkstra for resource 5
+Dijkstra does not find negative cycles
+ the max delta cost=2502
+Number of steps: 104
+---
+Path size: 104
+4223 1285 4024 10 9 543 3060 551 550 3162 862 1423 3059 3056 1534 3643 3237 3239 3232 1528 3789 541 1547 555 4053 1186 2990 872 1908 399 1905 1914 1177 4062 401 3117 3915 4102 4023 3113 398 1281 34 1282 1279 1275 3212 1276 1207 1272 1034 924 945 891 3602 700 567 3603 3035 568 3575 57 1048 2103 1047 3386 382 2106 2810 882 3601 4005 676 234 1978 499 1212 238 237 3628 236 2842 2713 736 2867 2837 2835 889 233 217 2839 3041 3427 216 3616 213 3428 840 839 1311 1312 3655 1313 4224 
+The path is correct.
+Number of comparisons: 3264
+Queue size: 233
+
+Pre-computation time: 0.0479286
+Computation time: 0.00026575
+Total time: 0.0798612

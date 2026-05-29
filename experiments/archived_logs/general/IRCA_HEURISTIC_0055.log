@@ -1,0 +1,44 @@
+Resource Constrained Shortest Path Application
+instances/general_rcsp/RENNES/RENNES_6d_1nd_0.rcsp
+RCSP Solver
+Parameters:
+Logging: 0
+Optimization: 1
+Tree Heuristic: 1
+Instance instances/general_rcsp/RENNES/RENNES_6d_1nd_0.rcsp loaded.
+Solving an RCSP instance with 4225 vertices, 1 non disposable resources, 6 disposable resources, with source=4223 and target=4224
+max_depth: 94
+vertex: 4224
+Disposable upper guard 0to target t =1000000000
+Disposable upper guard 1to target t =196920
+Disposable upper guard 2to target t =180882
+Disposable upper guard 3to target t =238167
+Disposable upper guard 4to target t =4536
+Disposable upper guard 5to target t =14265
+ | Dijkstra for resource 0
+ | Dijkstra for resource 1
+ | Dijkstra for resource 2
+ | Dijkstra for resource 3
+ | Dijkstra for resource 4
+ | Dijkstra for resource 5
+Dijkstra does not find negative cycles
+FIND MANDATORY EDGES:
+Upper bound and lower bound on guards to reach t:
+[1,1]
+mandatory resource id: 0
+2822->3561
+PRE-COMPUTE DIST FOR VERTICES OF MANDATORY EDGES:
+mandatory vertices size: 2
+compute non disposable dist for vertices 2822 and 3561
+ the max delta cost=3366
+Number of steps: 162
+---
+Path size: 162
+4223 1470 1469 791 1463 2841 1415 1473 1320 1407 1413 1414 3749 515 516 1054 934 932 1351 1646 935 1338 3959 1372 1639 1640 2073 1396 1339 1374 1373 4178 1340 912 1798 243 2075 2208 1944 2206 2204 1210 242 2202 3765 3287 3291 3288 3304 3302 3308 3303 844 3437 4144 4146 4145 4143 3492 226 227 3426 968 1036 3318 37 2137 3317 3081 894 1567 3508 70 703 3147 59 58 3357 567 3603 3605 3037 269 3406 270 1109 423 3850 422 271 272 809 906 2598 470 3368 3365 2606 2596 3362 3521 581 3369 1545 2215 2333 3947 579 3714 3713 2648 3089 2884 1013 574 3078 575 2881 573 1990 1991 1795 1794 2822 3561 2822 1794 1796 1832 3454 2213 609 608 3155 3154 287 395 2887 7 3884 4073 3084 2109 6 2786 2787 3129 2252 2646 1655 1477 1952 1476 2464 1561 2460 1652 1559 1558 2250 2251 4224 
+The path is correct.
+Number of comparisons: 5248
+Queue size: 333
+
+Pre-computation time: 0.0824827
+Computation time: 0.000615568
+Total time: 0.114503

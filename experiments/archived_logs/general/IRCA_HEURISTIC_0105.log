@@ -1,0 +1,36 @@
+Resource Constrained Shortest Path Application
+instances/general_rcsp/ISTANBUL/ISTANBUL_2d_1nd_0.rcsp
+RCSP Solver
+Parameters:
+Logging: 0
+Optimization: 1
+Tree Heuristic: 1
+Instance instances/general_rcsp/ISTANBUL/ISTANBUL_2d_1nd_0.rcsp loaded.
+Solving an RCSP instance with 10002 vertices, 1 non disposable resources, 2 disposable resources, with source=10000 and target=10001
+max_depth: 55
+vertex: 4173
+Disposable upper guard 0to target t =1000000000
+Disposable upper guard 1to target t =98415
+ | Dijkstra for resource 0
+ | Dijkstra for resource 1
+Dijkstra does not find negative cycles
+FIND MANDATORY EDGES:
+Upper bound and lower bound on guards to reach t:
+[1,1]
+mandatory resource id: 0
+4231->7696
+PRE-COMPUTE DIST FOR VERTICES OF MANDATORY EDGES:
+mandatory vertices size: 2
+compute non disposable dist for vertices 4231 and 7696
+ the max delta cost=15034
+Number of steps: 147
+---
+Path size: 147
+10000 6001 6000 5998 5973 5989 5990 5991 9606 9605 8543 5983 8335 8075 8074 441 4732 71 72 9627 45 38 39 8681 8682 9554 9957 2874 2948 8658 9938 9979 9980 8789 7734 2854 7736 2812 3207 7714 2951 2975 2976 7718 9130 3707 3695 4069 3433 3435 3803 3793 3599 3796 3601 3434 3802 3801 3800 3809 3807 9293 3583 7703 8661 2971 7702 2964 3585 4063 4064 4010 4011 4031 3946 3947 3948 3949 3950 3914 3902 3890 3940 1960 9900 4207 4226 7687 7688 7690 4231 7696 4231 4232 4228 4210 4204 4213 4200 4249 4234 4248 4235 4238 4240 4244 4225 4247 1962 9720 8049 8055 8047 8051 8776 4930 2868 7370 2869 4864 11 4868 1653 1646 1645 9658 1488 1501 1502 1487 13 14 917 1051 31 1273 1265 1268 7606 7605 8366 1276 1277 7619 2602 7622 10001 
+The path is correct.
+Number of comparisons: 1814
+Queue size: 319
+
+Pre-computation time: 0.197222
+Computation time: 0.000853688
+Total time: 0.267544

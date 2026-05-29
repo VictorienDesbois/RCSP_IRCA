@@ -1,0 +1,40 @@
+Resource Constrained Shortest Path Application
+instances/general_rcsp/RENNES/RENNES_2d_2nd_4.rcsp
+RCSP Solver
+Parameters:
+Logging: 0
+Optimization: 1
+Tree Heuristic: 1
+Instance instances/general_rcsp/RENNES/RENNES_2d_2nd_4.rcsp loaded.
+Solving an RCSP instance with 4225 vertices, 2 non disposable resources, 2 disposable resources, with source=4223 and target=4224
+max_depth: 87
+vertex: 2750
+Disposable upper guard 0to target t =1000000000
+Disposable upper guard 1to target t =77896
+ | Dijkstra for resource 0
+ | Dijkstra for resource 1
+Dijkstra does not find negative cycles
+FIND MANDATORY EDGES:
+Upper bound and lower bound on guards to reach t:
+[1,1]
+[1,1]
+mandatory resource id: 0
+mandatory resource id: 1
+2121->2122
+2884->3089
+PRE-COMPUTE DIST FOR VERTICES OF MANDATORY EDGES:
+mandatory vertices size: 4
+compute non disposable dist for vertices 2121 and 2122
+compute non disposable dist for vertices 2884 and 3089
+ the max delta cost=2502
+Number of steps: 14832
+---
+Path size: 166
+4223 2481 2482 2480 2479 3887 2501 2281 863 1422 546 3057 3242 3240 3235 1527 540 2703 2704 2005 4052 4053 1186 2990 872 1908 399 1905 1914 1179 1915 1913 1912 1918 1959 1958 1496 1497 1352 3810 1999 2000 4130 4116 4129 1483 563 565 871 870 1284 3423 1283 3424 1082 2138 869 892 1084 31 30 29 3939 2518 2130 2131 2126 3018 3625 2119 3645 2120 2112 2117 2116 778 2121 2122 2121 4172 3149 4148 4100 4159 4155 4156 4157 2874 3935 3505 432 1115 748 749 3953 752 1018 3346 4171 3364 3521 581 3369 1545 2215 2333 3947 579 3714 3713 2648 3089 2884 3089 2648 3713 3714 579 3947 274 2335 1544 1314 273 3372 3069 379 3207 198 3101 2936 3540 115 113 111 324 331 278 340 722 724 715 716 713 173 119 166 162 135 186 1296 219 218 2838 3041 3427 216 3616 213 3428 840 839 1311 3511 3512 4224 
+The path is correct.
+Number of comparisons: 192446
+Queue size: 8446
+
+Pre-computation time: 0.0735283
+Computation time: 0.0330721
+Total time: 0.133583

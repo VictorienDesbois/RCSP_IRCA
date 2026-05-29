@@ -1,0 +1,42 @@
+Resource Constrained Shortest Path Application
+instances/general_rcsp/ISTANBUL/ISTANBUL_2d_5nd_2.rcsp
+RCSP Solver
+Parameters:
+Logging: 0
+Optimization: 1
+Tree Heuristic: 0
+Instance instances/general_rcsp/ISTANBUL/ISTANBUL_2d_5nd_2.rcsp loaded.
+Solving an RCSP instance with 10002 vertices, 5 non disposable resources, 2 disposable resources, with source=10000 and target=10001
+max_depth: 54
+vertex: 5484
+Disposable upper guard 0to target t =1000000000
+Disposable upper guard 1to target t =291144
+ | Dijkstra for resource 0
+ | Dijkstra for resource 1
+Dijkstra does not find negative cycles
+FIND MANDATORY EDGES:
+Upper bound and lower bound on guards to reach t:
+[1,1]
+[1,1]
+[1,1]
+[1,1]
+[7,7]
+mandatory resource id: 0
+mandatory resource id: 1
+mandatory resource id: 2
+mandatory resource id: 3
+mandatory resource id: 4
+2596->2604
+4039->4045
+552->7982
+2749->4700
+PRE-COMPUTE DIST FOR VERTICES OF MANDATORY EDGES:
+mandatory vertices size: 8
+compute non disposable dist for vertices 2596 and 2604
+compute non disposable dist for vertices 4039 and 4045
+compute non disposable dist for vertices 552 and 7982
+compute non disposable dist for vertices 2749 and 4700
+ the max delta cost=15034
+terminate called after throwing an instance of 'std::bad_alloc'
+  what():  std::bad_alloc
+timeout: the monitored command dumped core

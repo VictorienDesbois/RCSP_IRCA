@@ -1,0 +1,14 @@
+/build
+/experiments/logs
+/experiments/logs_general
+/experiments/detailed_results_general.csv
+/experiments/detailed_results_classical.csv
+/experiments/global_results.csv
+/experiments/BaPTree.dot
+/experiments/results
+/experiments/.out
+/data
+/experiments/scripts/classical_rcsp/cache
+/experiments/scripts/classical_rcsp/logs
+/experiments/scripts/classical_rcsp/city_graphml
+/tests/build_tests

@@ -1,0 +1,28 @@
+Resource Constrained Shortest Path Application
+instances/general_rcsp/NEWYORK/NEWYORK_2d_0nd_1.rcsp
+RCSP Solver
+Parameters:
+Logging: 0
+Optimization: 1
+Tree Heuristic: 0
+Instance instances/general_rcsp/NEWYORK/NEWYORK_2d_0nd_1.rcsp loaded.
+Solving an RCSP instance with 10002 vertices, 0 non disposable resources, 2 disposable resources, with source=10000 and target=10001
+max_depth: 67
+vertex: 2906
+Disposable upper guard 0to target t =1000000000
+Disposable upper guard 1to target t =10032
+ | Dijkstra for resource 0
+ | Dijkstra for resource 1
+Dijkstra does not find negative cycles
+ the max delta cost=28430
+Number of steps: 55
+---
+Path size: 55
+10000 151 166 7538 7645 7649 7648 7647 171 9587 9104 8934 9103 6381 6378 159 6699 9488 9996 6399 6392 8134 6395 7026 6692 8083 8079 6319 7580 6214 6215 6424 6420 6351 6345 6346 6347 9437 8697 7059 9438 8113 8115 8116 8114 8698 8699 6933 1652 4609 9476 9477 1041 8756 10001 
+The path is correct.
+Number of comparisons: 515
+Queue size: 93
+
+Pre-computation time: 0.0801519
+Computation time: 0.000339469
+Total time: 0.123247

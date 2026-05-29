@@ -1,0 +1,43 @@
+[INFO] input arg[0]=./solvers/ERCA/run_erca
+[INFO] input arg[1]=14664
+[INFO] input arg[2]=215264
+[INFO] input arg[3]=3600
+[INFO] input arg[4]=8
+[INFO] input arg[5]=instances/NEWYORK_ERCA/NEWYORK-c1.gr
+[INFO] input arg[6]=instances/NEWYORK_ERCA/NEWYORK-c2.gr
+[INFO] input arg[7]=instances/NEWYORK_ERCA/NEWYORK-c3.gr
+[INFO] input arg[8]=instances/NEWYORK_ERCA/NEWYORK-c4.gr
+[INFO] input arg[9]=instances/NEWYORK_ERCA/NEWYORK-c5.gr
+[INFO] input arg[10]=instances/NEWYORK_ERCA/NEWYORK-c6.gr
+[INFO] input arg[11]=instances/NEWYORK_ERCA/NEWYORK-c7.gr
+[INFO] input arg[12]=instances/NEWYORK_ERCA/NEWYORK-c8.gr
+[INFO] input arg[13]=5303
+[INFO] input arg[14]=111824
+[INFO] input arg[15]=122242
+[INFO] input arg[16]=145651
+[INFO] input arg[17]=253
+[INFO] input arg[18]=37395
+[INFO] input arg[19]=5350
+[INFO] input arg[20]=logs/NEWYORK_instance_7r_13.txt_result.txt
+ get resource limit 5303
+ get resource limit 111824
+ get resource limit 122242
+ get resource limit 145651
+ get resource limit 253
+ get resource limit 37395
+ get resource limit 5350
+Running read_graph_file(): 
+cost_fname 0: instances/NEWYORK_ERCA/NEWYORK-c1.gr
+cost_fname 1: instances/NEWYORK_ERCA/NEWYORK-c2.gr
+cost_fname 2: instances/NEWYORK_ERCA/NEWYORK-c3.gr
+cost_fname 3: instances/NEWYORK_ERCA/NEWYORK-c4.gr
+cost_fname 4: instances/NEWYORK_ERCA/NEWYORK-c5.gr
+cost_fname 5: instances/NEWYORK_ERCA/NEWYORK-c6.gr
+cost_fname 6: instances/NEWYORK_ERCA/NEWYORK-c7.gr
+cost_fname 7: instances/NEWYORK_ERCA/NEWYORK-c8.gr
+p:num_nodes: 219218
+p:num_edges: 559717
+num_nodes: 219218
+num_edges: 559717
+cdims: 8
+[INFO] RunERCA, M=8 time_limit = 3600

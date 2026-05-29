@@ -1,0 +1,44 @@
+[INFO] input arg[0]=./solvers/ERCA/run_erca
+[INFO] input arg[1]=2254
+[INFO] input arg[2]=4007
+[INFO] input arg[3]=3600
+[INFO] input arg[4]=4
+[INFO] input arg[5]=instances/RENNES_ERCA/RENNES-c1.gr
+[INFO] input arg[6]=instances/RENNES_ERCA/RENNES-c2.gr
+[INFO] input arg[7]=instances/RENNES_ERCA/RENNES-c3.gr
+[INFO] input arg[8]=instances/RENNES_ERCA/RENNES-c4.gr
+[INFO] input arg[9]=20784
+[INFO] input arg[10]=26018
+[INFO] input arg[11]=27063
+[INFO] input arg[12]=logs/RENNES_instance_3r_1.txt_result.txt
+ get resource limit 20784
+ get resource limit 26018
+ get resource limit 27063
+Running read_graph_file(): 
+cost_fname 0: instances/RENNES_ERCA/RENNES-c1.gr
+cost_fname 1: instances/RENNES_ERCA/RENNES-c2.gr
+cost_fname 2: instances/RENNES_ERCA/RENNES-c3.gr
+cost_fname 3: instances/RENNES_ERCA/RENNES-c4.gr
+p:num_nodes: 4221
+p:num_edges: 8919
+num_nodes: 4221
+num_edges: 8919
+cdims: 4
+[INFO] RunERCA, M=4 time_limit = 3600
+OPEN LIST SIZE: 499
+[INFO] ERCAKd::_PostProcRes...
+[INFO] computation time: 0.0131615
+[INFO] ERCAKd::Search exit.
+Total computation time: 0.04799
+
+===== ERCA result.txt =====
+Results: 
+rt_initHeu: 0.0103722
+rt_search: 0.0131615
+timeout: 0
+N: 1
+Label: 6512
+[9298,20393,25689,26766,]
+2254 2647 2253 3130 2789 2790 1479 1480 1599 2329 2328 2780 2781 2782 2786 2522 2521 4108 851 559 561 2451 902 1100 1588 1096 2474 2141 2144 2476 2477 1090 1088 1089 32 1085 893 869 3877 3031 3648 3390 1325 33 3971 34 2332 1280 1283 35 3121 1594 4067 3733 36 2137 37 3320 3319 1037 969 3427 228 227 3493 4144 4146 3437 4145 3438 845 3304 3309 2708 3855 3300 3305 3289 3292 3288 3766 3767 2946 923 1706 2987 1072 1071 1943 1434 503 504 1212 4189 4190 866 3762 4022 3763 2430 1331 2431 796 2851 797 800 798 799 806 801 805 52 53 3073 3672 2791 4007 
+
+===== END result.txt =====

@@ -1,0 +1,6 @@
+# Auto-generated experiment instance with tau=0.8
+graph_file instances/RENNES.rcsp
+erca_files instances/RENNES_ERCA/RENNES-c1.gr instances/RENNES_ERCA/RENNES-c2.gr instances/RENNES_ERCA/RENNES-c3.gr instances/RENNES_ERCA/RENNES-c4.gr instances/RENNES_ERCA/RENNES-c5.gr instances/RENNES_ERCA/RENNES-c6.gr instances/RENNES_ERCA/RENNES-c7.gr instances/RENNES_ERCA/RENNES-c8.gr
+source 2762
+target 257
+resource_upper_bounds 22368 21959 27724 615 2247 1689 1051

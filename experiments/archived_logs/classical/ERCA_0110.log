@@ -1,0 +1,43 @@
+[INFO] input arg[0]=./solvers/ERCA/run_erca
+[INFO] input arg[1]=5958
+[INFO] input arg[2]=29850
+[INFO] input arg[3]=3600
+[INFO] input arg[4]=8
+[INFO] input arg[5]=instances/ISTANBUL_ERCA/ISTANBUL-c1.gr
+[INFO] input arg[6]=instances/ISTANBUL_ERCA/ISTANBUL-c2.gr
+[INFO] input arg[7]=instances/ISTANBUL_ERCA/ISTANBUL-c3.gr
+[INFO] input arg[8]=instances/ISTANBUL_ERCA/ISTANBUL-c4.gr
+[INFO] input arg[9]=instances/ISTANBUL_ERCA/ISTANBUL-c5.gr
+[INFO] input arg[10]=instances/ISTANBUL_ERCA/ISTANBUL-c6.gr
+[INFO] input arg[11]=instances/ISTANBUL_ERCA/ISTANBUL-c7.gr
+[INFO] input arg[12]=instances/ISTANBUL_ERCA/ISTANBUL-c8.gr
+[INFO] input arg[13]=53915
+[INFO] input arg[14]=57635
+[INFO] input arg[15]=66181
+[INFO] input arg[16]=878
+[INFO] input arg[17]=3168
+[INFO] input arg[18]=1125
+[INFO] input arg[19]=2776
+[INFO] input arg[20]=logs/ISTANBUL_instance_7r_18.txt_result.txt
+ get resource limit 53915
+ get resource limit 57635
+ get resource limit 66181
+ get resource limit 878
+ get resource limit 3168
+ get resource limit 1125
+ get resource limit 2776
+Running read_graph_file(): 
+cost_fname 0: instances/ISTANBUL_ERCA/ISTANBUL-c1.gr
+cost_fname 1: instances/ISTANBUL_ERCA/ISTANBUL-c2.gr
+cost_fname 2: instances/ISTANBUL_ERCA/ISTANBUL-c3.gr
+cost_fname 3: instances/ISTANBUL_ERCA/ISTANBUL-c4.gr
+cost_fname 4: instances/ISTANBUL_ERCA/ISTANBUL-c5.gr
+cost_fname 5: instances/ISTANBUL_ERCA/ISTANBUL-c6.gr
+cost_fname 6: instances/ISTANBUL_ERCA/ISTANBUL-c7.gr
+cost_fname 7: instances/ISTANBUL_ERCA/ISTANBUL-c8.gr
+p:num_nodes: 39507
+p:num_edges: 103586
+num_nodes: 39507
+num_edges: 103586
+cdims: 8
+[INFO] RunERCA, M=8 time_limit = 3600
